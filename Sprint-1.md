@@ -1,5 +1,83 @@
-## Sprint 1
+# Sprint 1
 
+Table of Contents
+
+[User Stories](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#user-stories)
+
+[Minutes](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#minutes)
+
+&nbsp; [Sprint Planning](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-planning)
+
+&nbsp; [Backlog Refinement](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-backlog-refinement)
+
+&nbsp; [Sprint Retrospective](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-retrospective)
+
+&nbsp; [Daily Scrum](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#daily-scrum)
+
+
+***
+
+## User Stories
+
+## 1.
+As a registered user, I want to be able to login so that I can view personalised data
+
+**Acceptance Tests**
+
+* As a registered logged-out user I want to be able to sign in to a website so that I can view a personalised welcome message.
+
+* As a user I want to be able to view the login screen on a mobile device so that I can still use the site effectively.
+
+<br />
+
+## 2. 
+As a user (logged in and logged out), I want to be able to view the home page so that I can access different functionality.
+
+**Acceptance Tests**
+
+* As a logged in user I want to be able to view the home page so that I can view content relevant to my account.
+
+* As a user I want to be able to view the home screen on a mobile device so that I can still use the site effectively.
+
+<br />
+
+## 3. 
+As a unregistered user, I want to be able to view the sign up so that I can use jinx* functionality
+
+_*jinx is the name of the application_
+
+**Acceptance Tests**
+
+* As a unregistered user I want to be able to fill in the form for creating my account on the website so that my account can be created.
+
+* As a user I want to be able to view the sign up screen on a mobile device so that I can still use the site effectively.
+
+<br />
+
+## 4. 
+As a logged-in user, I want to be able to log out so that my session can be ended.
+
+**Acceptance Tests**
+
+* As a logged-in user I want to be able to log out so that I can end my session and be redirected to the login screen.
+
+* As a user I want to be able interact with the logout functionality on a mobile device so that I can still use the site effectively.
+
+<br />
+
+## 5. 
+As a logged-in user, I want to be able to view personalised data so that I can have a personalised expression.
+
+**Acceptance Tests**
+
+* As a logged-in user, I want to be able to view personalised data so that I can have a personalised expression.
+
+* As a user I want to be able to view my personalised content on a mobile device so that I can still use the site effectively.
+
+## Use Case Diagram
+![Use Case Diagram](https://drive.google.com/drive/u/1/folders/1lE6qM_WPacQfqv8Gl1ToOukGyaMxeHZr)
+
+## Minutes
 
 ### Sprint Planning
 _Date:_ 1 April 2021
@@ -761,6 +839,132 @@ Yesterday I researched more features offered by Vuetify to incorporate into the 
 Andrew Boyley — Today at 09:34
 
 Yesterday I waited for power to come on it did not. Today I will set up the CI and try figure out how it works at the same time. I'm also struggling to balance everything.
+
+Ireton Liu — 06/04/2021
+
+Yesterday I researched using the mocha framework for backend unit testing. Today I will work with William and integrate some of it into the backend. Also struggling with time management.
+
+Andrew Boyley — 06/04/2021
+
+Speaking of, the FE uses mocha and chai
+
+Ireton Liu — 06/04/2021
+
+Well then that's perfect
+
+William Hill — 06/04/2021
+
+Yesterday, I built a skeleton for the API and today I'm working with Ireton to get the testing in place before I start fleshing out the API. I'm currently struggling with not going down rabbit holes, especially with testing, because my word:weary:
+
+Alex Vogt — 06/04/2021
+
+Yesterday I played around with vue.js and today I am going to start on the home page from the repo, just struggling with balancing uni with the project and other commitments :weary:
+James Alence — 06/04/2021
+
+Since we dont know if we are using the lamp server yet I have set up a mongodb database locally for now and will try connect it to the frontend once thats done. I have also looked at a tutorial on connecting to a mongodb database through node.js
+
+Je-Mé — 06/04/2021
+
+I spoke to Rylan about that. He said I need to ask Shun to make a virtual machine for us - not sure how long that will take. My tutor friend says it took a month in their group (which is super long)
+
+I'll ask when I ask if we can have one how long it'll take
+
+Je-Mé — 06/04/2021
+
+Yesterday I tried to understand the MEVN stack and APIs. Today I played around with API calls and spoke to the relevant people about getting our stuff on the LAMP server. My obstacle at the moment is getting the server stuff sorted so we can deliver something end if sprint
+
+James Alence — 06/04/2021
+
+ok I see, well for now I don't think an entirely functional database id necessarily for the first few steps of our product. Even if it takes a month to set up i think there's plenty we can do without it for now
+
+I still need to understand exactly how the api and MEVN works, I've messaged William to see if we could organize a call to talk about it
+
+Je-Mé — 06/04/2021
+
+I'd actually like to join that call to make sure my understanding that I've built up is correct
+If you don't mind
+
+James Alence — 06/04/2021
+
+cool, I'll let you know when it happens then
+
+Je-Mé — 06/04/2021
+
+Thank you
+
+William Hill — 06/04/2021
+
+Definitely. We’ll still have all the functionality and can make sure it’s working with tests. We just won’t be able to communicate between front and back end, so we won’t have a live product yet
+
+William Hill — 06/04/2021
+
+Are you happy to do it after our meeting tomorrow morning?
+
+Luka Zatezalo — 06/04/2021
+
+learned basics of mongodb so that using the database will not be new and hard to use, also looked what frameworks could be good for writing unit tests
+
+James Alence — 06/04/2021
+
+@William Hill sure, before or after the meeting with the rest?
+
+William Hill — 06/04/2021
+
+After. I don't think the meeting will take long
+
+James Alence — 06/04/2021
+
+sounds good
+
+@Je-Mé that good with you?
+
+Je-Mé — 06/04/2021
+
+Yeah I'm good with that thanks :blush:
+
+**7 April 2021**
+
+William Hill — Yesterday at 13:33
+
+Yesterday, I worked with Ireton to research API testing methods and implemented some basic tests. Today, I’m working with James to build the user database model and update the user endpoint to use this model. I am still struggling a bit with time management, but I’m starting to get a grip on it
+
+Ireton Liu — Yesterday at 14:01
+
+Yesterday, I worked with William on what he just mentioned. ATM the task assigned to me in the sprint planning can't  be completed due to us not having the right permissions on the Wits lamp server. So I'm currently struggling to find something to do.
+
+Andrew Boyley — Yesterday at 14:35
+
+Yesterday I implemented the FE CI. Today I removed the vuetify boilerplate and showed everybody the basics of Vue. I'm struggling to find time to relax lol
+
+Je-Mé — Yesterday at 15:50
+
+Yesterday I played around with API calls and spoke to the relevant people about getting our stuff on the LAMP server. Today I attended Andrew's Vue crash course, met with William and James to understand how the API and the DB fit together and read up on the axios documentation for API calls that Andrew mentioned. I will also be making sure the local repo is set up properly on my side tonight. Currently my obstacle is the slow response times of the LAMP people coupled with my computer's misbehaviour.
+
+Luka Zatezalo — Yesterday at 20:21
+
+watched a tutorial on node.js and tried to set up mocha and chai
+
+James Alence — Yesterday at 20:29
+
+I met with William this morning to better understand the basics of the API and this afternoon I attended Andrew's vue extravaganza and this evening i met with william again to properly learn the process of setting up object models in node for mongodb databases
+
+Alex Vogt — Yesterday at 20:32
+
+Today I recloned the repo and watched andrews crash course or as put better by James, Andrew's extravaganza. And I also read through alot of the vue.js documentation
+
+Joshua Wacks(2143116) — Yesterday at 20:37
+
+Today I connected to the VCS, watched Andrew's crash course tomorrow I plan to start on the sign up page and I'm struggling to find time to do all this
+
+**8 April 2021**
+
+William Hill — Today at 12:16
+
+Yesterday, I worked with James to build the User model and started writing more robust tests for the user endpoint. Today, I'm going to finish up those tests and hopefully start fleshing out the api to pass the tests. One of my problems was not having time to also research and implement file handling for the profile pictures, but Ireton has kindly agreed to help with that :slight_smile:
+
+Andrew Boyley — Today at 13:00
+
+Yesterday I introduced Vue to everybody. Today I helped set up the login screen and BE CI. I'm struggling to understand testing and CI at the moment
 
 
 ***
