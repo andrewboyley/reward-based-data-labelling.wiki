@@ -12,7 +12,7 @@ Table of Contents
 
 &nbsp; [Sprint Retrospective](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-retrospective)
 
-&nbsp; [Daily Scrum](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#daily-scrum)
+&nbsp; [Daily Scrum](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#daily-scrum)
 
 
 ***
