@@ -2,15 +2,15 @@
 
 Table of Contents
 
-[User Stories](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#user-stories)
+[User Stories](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#user-stories)
 
-[Minutes](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#minutes)
+[Minutes](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#minutes)
 
-&nbsp; [Sprint Planning](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-planning)
+&nbsp; [Sprint Planning](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#sprint-planning)
 
-&nbsp; [Backlog Refinement](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-backlog-refinement)
+&nbsp; [Backlog Refinement](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#sprint-backlog-refinement)
 
-&nbsp; [Sprint Retrospective](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/_edit#sprint-retrospective)
+&nbsp; [Sprint Retrospective](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#sprint-retrospective)
 
 &nbsp; [Daily Scrum](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#daily-scrum)
 
