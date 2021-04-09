@@ -77,7 +77,7 @@ As a logged-in user, I want to be able to view personalised data so that I can h
 * As a user I want to be able to view my personalised content on a mobile device so that I can still use the site effectively.
 
 ## Use Case Diagram
-![Use Case Diagram](https://drive.google.com/drive/u/1/folders/1lE6qM_WPacQfqv8Gl1ToOukGyaMxeHZr)
+![Use Case Diagram](https://drive.google.com/file/d/1eSClxWlt3wD7rux9ahtCYSxDrEJt68UL/view?usp=sharing)
 
 ## Minutes
 
