@@ -10,6 +10,8 @@ Table of Contents
 
 &nbsp; [Backlog Refinement](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#sprint-backlog-refinement)
 
+&nbsp; [Sprint Review](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#sprint-review)
+
 &nbsp; [Sprint Retrospective](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#sprint-retrospective)
 
 &nbsp; [Daily Scrum](https://github.com/andrewboyley/reward-based-data-labelling/wiki/Sprint-1/#daily-scrum)
@@ -177,15 +179,33 @@ _Time:_ 13h00-14h00
 
 _Attendees:_
 
-Jiahao Huo, James Alence, Ireton Liu, Alex Vogt, Andrew Boyley, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
+Jiahao Huo, James Alence, Ireton Liu, Alex Vogt, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda**
-Evaluating the effectiveness of the user stories implemented
-Adding new functionality where necessary
-Cutting functionality where necessary
+
+* Evaluating the effectiveness of the user stories implemented
+* Adding new functionality where necessary
+* Cutting functionality where necessary
 
 #### **Summary**
-[to be completed]
+* Login Screen shown
+  * Cant see password until eye is clicked
+  * Login event
+  * Result: Happy
+* Sign up screen shown
+  * Button moving between login and signup shown
+  * Q: Does it also work for the back button?
+  * A: Yes
+  * Result: Happy
+* Overall result of frontend: Happy with progress
+* Backend shown
+  * Request processed through Postman
+  * Data shown as json
+  * Interaction with DB
+  * Result: Happy
+* Overall result of backend: Happy with progress
+* Discussion about lack of access to virtual machine at MSL 
+
 
 ***
 
