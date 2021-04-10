@@ -3,7 +3,7 @@
 
 Table of contents
 
-[Use Cases](https://github.com/andrewboyley/reward-based-data-labelling/wiki/_new#use-cases)
+[Use Cases](#use-cases)
 
 Use Case Diagram
 
