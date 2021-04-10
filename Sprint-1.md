@@ -175,7 +175,7 @@ Plus the following to get everything up and running
 ### Sprint Review
 _Date:_ 9 April 2021
 
-_Time:_ 13h00-14h00
+_Time:_ 13h00-13h30
 
 _Attendees:_
 
@@ -985,6 +985,114 @@ Yesterday, I worked with James to build the User model and started writing more 
 Andrew Boyley — Today at 13:00
 
 Yesterday I introduced Vue to everybody. Today I helped set up the login screen and BE CI. I'm struggling to understand testing and CI at the moment
+
+Joshua Wacks(2143116) — 08/04/2021
+
+Yesterday I added some more features to the login screen , today I will start and finish the sign up ui. I am struggling to understand testing.
+
+William Hill — 08/04/2021
+
+I've got a pretty good handle on testing over the past couple of days, so I'd be happy to have a call and run through the principles and how to go about it. Obviously, everything I know is quite backend-oriented, but it should be quite similar to the frontend
+
+Joshua Wacks(2143116) — 08/04/2021
+
+Yes that'll help a lot, can we do sometime this afternoon?
+
+William Hill — 08/04/2021
+
+Could we possibly do later this evening? I'm a bit jam packed this afternoon
+
+Joshua Wacks(2143116) — 08/04/2021
+
+I am jam packed this evening haha , but let's try tonight
+
+William Hill — 08/04/2021
+
+Or we can do the morning?
+
+Joshua Wacks(2143116) — 08/04/2021
+
+That will be much better
+
+Luka Zatezalo — 08/04/2021
+
+for end to end testing i was told that cypress is one of the best
+
+so busy looking into that now
+
+William Hill — 08/04/2021
+
+8:30?
+
+Ireton Liu — 08/04/2021
+
+Yesterday, I did not do anything constructive due to reason mentioned yesterday. Today I will work on file handling and storage on BE. Again struggling to manage the amount of work that needs to be done for uni.
+
+Luka Zatezalo — 08/04/2021
+
+today i looked into end to end testing and spoke to a few people in industry and they recommend that i use cypress, so i looked into some tutorials for that
+
+Je-Mé — 08/04/2021
+
+Yesterday I attended the vue crash course, today I dealt with sprint documentation and started playing around with API calls for the application. My biggest obstacle at the moment is staying focused on one thing
+
+Alex Vogt — 08/04/2021
+
+Today I couldn't get much work done for the project as I would of liked as I had to focus on uni today as I've fallen a bit behind but I completed the home page, I just need to create a test for it and then push it to the repo
+
+James Alence — Yesterday at 01:22
+
+Today ireton taught me more about how to use git, I can't work on connecting the front-end ui and the api yet since they're in separate repositories
+
+Luka Zatezalo — Yesterday at 01:22
+
+Today ireton also taught me how to use git better
+
+i also cant really test my code to see if the tests are working because the front end and back end arent connected
+
+**9 April 2021**
+
+Ireton Liu — Yesterday at 18:38
+
+Today, I added some basic tests to the sign up screen that checks if the UI elements exists in the DOM, I've pushed this update to a new branch called signup_tests. Struggling to understand what makes a test meaningful and what makes it redundant.
+
+James Alence — Yesterday at 19:54
+
+Today I watched a bunch of tutorials on vue and put everything on the signup screen into a JSON object, next i just need to see if i can POST it to a local Mongodb database
+
+Joshua Wacks(2143116) — Yesterday at 20:36
+
+Today I setup the tests for the login screen and finished the ui of the sign up screen. I will continue to make the tests for the login screens more extensive
+
+Je-Mé — Yesterday at 20:59
+
+Yesterday I started playing around with API calls for the application. Today I cloned the server so that I can try and make API calls and test them locally. I also started implementing the functionality for the Login Screen. As before, staying focused on one thing is an obstacle for me but I'm working on it.
+
+Luka Zatezalo — Yesterday at 21:01
+
+also tried to set up cypress on my local machine to try get some e2e working but am having trouble
+
+will continue with it tomorrow
+
+Alex Vogt — Yesterday at 21:38
+
+Today I made the test for the home page but unfortunately I could not push to the repo since I don't have the perms to do that :smiling_face_with_tear:
+
+William Hill — Yesterday at 22:48
+
+Yesterday, I finished the tests for posts to /user. Today, I'm going to write the tests for the other endpoints. I was struggling with a lack of sleep, but a cat nap this afternoon fixed all of that :slight_smile:
+
+Joshua Wacks(2143116) — Yesterday at 23:22
+
+In your experience what's the right amount of time for a good nap? :thinking:
+
+Je-Mé — Today at 09:01
+
+It depends on what you're trying to do.
+
+Quick energy: 10-20 min
+Short-term energy: 30-60 min
+Longer-term energy: 90 min (which is a full REM cycle so you feel more rested afterward)
 
 
 ***
