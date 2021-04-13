@@ -8,7 +8,7 @@ Table of Contents
 
 &nbsp; [Sprint Planning](#sprint-planning)
 
-&nbsp; [Backlog Refinement](#sprint-backlog-refinement)
+&nbsp; [Backlog Refinement](#backlog-refinement)
 
 &nbsp; [Sprint Review](#sprint-review)
 
@@ -210,6 +210,49 @@ Jiahao Huo, James Alence, Ireton Liu, Alex Vogt, William Hill, Luka Zatezalo, Je
 ***
 
 ### Sprint Retrospective
+_Date:_ 12 April 2021
+
+_Time:_ 14h15-15h00
+
+_Attendees:_
+
+James Alence, Ireton Liu, Alex Vogt, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks, Andrew Boyley
+
+**Agenda**
+
+* Evaluating the sprint and stating what went well, what went poorly and how we intend to improve in the future
+
+#### **Summary**
+What went well
+
+* Everyone mentioned that they were really grateful they could ask for help, that other people asked for help and that help was provided
+* A few people mentioned that they were grateful it wasn’t a problem that they weren’t familiar with a problem set and could learn on the go, rather than contribute nothing
+* Additionally, those who knew had a better idea of what was happening were grateful for the willingness to learn
+* William mentioned that he thought we broke down the user stories into sufficiently doable tasks, although they could probably be broken down even further
+* Meaningful meetings - little to no talking in circles
+
+What went poorly
+
+* We all agreed we bit off a bit more than we can chew this week and we need to take on less work in the future
+* We need to learn more about testing - that learning curve was surprisingly high
+* We need to do TDD not code then test
+* Weird assignment of tasks where certain tasks were blocked by other tasks caused a few problems for us including some people having nothing to do, being unable to access the files you need to be working on because two tasks depend on one another and poor communication around the handoff process
+
+How to do better in future
+
+* Break tasks down smaller - small enough that one task can easily be done in a day
+* Push to the feature branches more often (daily if possible)
+* Learn how to do test driven development properly and then do it
+* Start with thinking about tests do dummy calls
+* Then write tests
+* Then write functionality
+* Merge once there is a fully functional feature, don’t wait to do all the merges at the end
+* Manage jira board better so that tasks spend some time in the “in progress” column rather than going straight from todo to done
+* Improve error handling
+* Use typescript with its types instead of using it like javascript
+* Have a meeting about naming conventions so that they can be more uniform
+
+
 
 ***
 
