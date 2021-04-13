@@ -81,11 +81,35 @@ Particular mention was made to resolve any outstanding issues from GitHub Issues
 
 The User Stories identified for completion:
 * Develop a 'create a job' screen
+  * Create the Job slug vue page
+  * Add forms to the page
+  * Submit job to API
+  * Create collections in database
+  * Create API endpoint
+  * Add a discard button
 * Be able to upload images as part of a job
+  * Create image upload API endpoint
+  * Compress/normalize images to some standard client side
+  * Create image upload form
 * Be able to upload labels (to use as tags at a later date)
+  * Add the label text box
+  * Add vuetify pills for each label inside the text box
 * Create a view job screen
+  * Create the view job slug
+  * Fetch data from API to populate slug
+  * Add buttons to accept job
+  * Add button/ui element to go back
+  * Lazy load images from API
+  * Create image fetch API endpoint
 * Create a list of jobs in summary/card form
+  * Create the job card slug
+  * Create list layout for job cards
+  * Fetch job from API
+  * Add to top button to list layout
 * Add a landing page
+  * Add about text
+  * Add buttons to login or go to profile if logged in
+  * Add concept art
 
 The Tasks identified for completion:
 * Set up MEVN stack on Lamp
