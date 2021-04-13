@@ -34,7 +34,7 @@ Minutes
 
 ## Minutes
 ### Sprint Planning
-### Sprint Planning
+### Meeting With Client
 _Date:_ 9 April 2021
 
 _Time:_ 13h30-14h00
@@ -60,6 +60,40 @@ In the future he's be interested to see
 * if you're logged in on one tab and you open a new tab you are logged in there too
 * if you lose internet connectivity or you stop halfway through a labelling session you don't have to start all over again you can pick up where you left off
 
+
+### Meeting Without Client
+_Date:_ 13 April 2021
+
+_Time:_ 18h00-19h30
+
+_Attendees:_
+
+Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes
+
+**Agenda**
+
+* Identification of most important features for the sprint
+* Breaking down the identified features into sub-tasks
+
+#### **Summary**
+
+Particular mention was made to resolve any outstanding issues from GitHub Issues.
+
+The User Stories identified for completion:
+* Develop a 'create a job' screen
+* Be able to upload images as part of a job
+* Be able to upload labels (to use as tags at a later date)
+* Create a view job screen
+* Create a list of jobs in summary/card form
+* Add a landing page
+
+The Tasks identified for completion:
+* Set up MEVN stack on Lamp
+* Create a network manager module
+* Write API documentation
+* Containerise server
+* Migrate to jest for front-end testing
+* Use a naming convention
 
 ***
 
