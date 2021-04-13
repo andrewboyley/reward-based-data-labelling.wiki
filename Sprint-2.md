@@ -1,29 +1,104 @@
 # Sprint 2
 <br/>
 
-Table of contents
+[User Stories](#user-stories)
 
-[Use Cases](#use-cases)
+[Use Case Diagram](#use-case-diagram)
 
-Use Case Diagram
+[Minutes](#minutes)
 
-Minutes
+&nbsp; [Sprint Planning](#sprint-planning)
 
-&nbsp; Sprint Planning
+&nbsp; &nbsp; &nbsp; &nbsp; [Meeting With Client](#meeting-with-client)
 
-&nbsp; Backlog Refinement
+&nbsp; &nbsp; &nbsp; &nbsp; [Meeting Without Client](#meeting-without-client)
 
-&nbsp; Sprint Review
+&nbsp; [Backlog Refinement](#backlog-refinement)
 
-&nbsp; Sprint Retrospective
+&nbsp; [Sprint Review](#sprint-review)
 
-&nbsp; Daily Scrum
+&nbsp; [Sprint Retrospective](#sprint-retrospective)
+
+&nbsp; [Daily Scrum](#daily-scrum)
 
 
 ***
 
+## User Stories
 
-## Use Cases
+## 1.
+As a logged-in user, I would like to be able to create a job by filling in the required fields so that I would be able to submit it for other users to see.
+
+**Acceptance Criteria**
+* Have a field to upload a collection of images
+* Be able to add a title to the job
+* Be able to have the job linked to my user
+* Be able to add a description to the job
+* Have a button to submit my job once I am done filling out the info
+* Have a section where I can add labels to my data
+* Have a button that discards the job and takes me out of the create job screen
+* Must be mobile responsive
+
+<br />
+
+## 2.
+
+As a user, I would like to upload the images, so that they can be submitted as part of a job to be labeled in the future.
+
+**Acceptance Criteria**
+* Have an area where uploaded files are reflected.
+* Be able to upload files by selecting files/folder.
+* Have a button that shows the file explorer where files can be selected.
+* Reflect the images as part of the job once uploaded.
+* Be able to remove uploaded images.
+
+<br />
+
+## 3.
+As a user, I would like to be able to add labels to the images that I have uploaded so that at some point in the future, people can check them in a radiobox-like fashion
+
+**Acceptance Criteria**
+* Have a field that allows you to add labels
+* Have a button that submits that label
+* The label is reflected as part of a list once added (pills)
+* The user should be able to submit a label by pressing enter
+* The labels should be contained within the components data as an array
+
+<br />
+
+## 4.
+As a logged in user I would like to view a description of a job in more detail so that I can find out more about the job
+
+**Acceptance tests**
+* Job title present
+* Description of job present
+* Possible labels to label the images shown(?)
+* Options to accept/request the job available
+* Option to go back to job list present
+* The page is mobile responsive
+
+<br />
+
+## 5.
+As a user I would like to be able to view a list of available, accepted and posted  jobs in the home screen so that I may view more information about the jobs as well as the jobs I have accepted and and the jobs I may want to accept
+
+**Acceptance Criteria**
+* Have navigation between available, accepted and posted jobs
+* Card views containing summarized  job details present to show the user
+* Users should be able to click on cards to view cards in greater detail
+
+<br />
+
+## 6.
+As a user who has just entered the page i will be able to see about the website as well as go to the login or signup page so that i can learn about the website as well as sign-up or login.
+
+**Acceptance criteria**
+* Be able to go to the sign-up page
+* Be able to go the the login page
+* See a nice welcome page filled with the relevant information about the website.
+* The page is mobile responsive
+
+<br />
 
 ***
 
