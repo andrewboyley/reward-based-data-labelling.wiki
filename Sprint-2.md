@@ -197,6 +197,86 @@ The Tasks identified for completion:
 ***
 
 ### Backlog Refinement
+_Date:_ 13 April 2021
+
+_Time:_ 9h00-10h30
+
+_Attendees:_
+
+Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
+
+**Agenda**
+
+
+* Items readded from sprint 1 to the backlog
+* Adding any new items to the product backlog
+* Reorganising the product backlog by importance
+  * before
+  * after
+
+#### **Summary**
+
+* No need to edit/modify epics - they still contain all the high-level functionality
+* Item re-added to backlog form Sprint 1:
+  * Set up MEVN stack on Lamp
+  * Have content that can only be viewed by logged in users
+* New items added to the backlog:
+  * Relook at sprint 1 - make sure can handle pass/fail cases (BUG)
+  * Fix ts types (BUG)
+  * Use a naming convention (BUG)
+  * Add visual hints to sign up page for failed data validation
+  * Migrate to jest for front-end testing
+  * Change password rules to use RE
+  * Link sessions across tabs/pages
+  * When labelling, have real-time updates to DB
+  * Add support for offline functionality
+  * Create a job
+  * Accept a job
+  * View Jobs
+  * Create a lanning zone
+  * Add home page (with a dashboard)
+  * View the jobs that I posted
+  * Have tabs to navigate the site internally
+* Order of the backlog (stories) after re-prioritisation (and breaking down into PBIs):
+  * Create a UI element standard
+  * Develop a 'create a job' screen
+  * Be able to upload images as part of a job
+  * Be able to upload labels (to use as tags at a later date)
+  * Create a view job screen
+  * Create a list of jobs in summary/card form
+  * Add a landing page
+  * View the status of jobs that I posted
+  * Add a Homepage (with a dashboard)
+  * Accept a job
+  * ADD A DARK MODE
+  * Include control data in uploaded data
+  * Ability to update profile
+  * Have the ability to view the page on mobile devices (responsive)
+  * Have content that can only be viewed by logged in users
+  * Ability to signup/login with google/github account
+  * Reset Forgotten Password
+  * Have tabs to navigate the site internally
+  * Add authentication (like JWT)
+  * Have ability to browse as guest
+  * Link sessions across tabs/pages
+  * When labelling, have real-time updates to DB
+  * Add support for offline functionality
+  * Stay logged in
+* Tasks after re-prioritisation:
+  * Set up MEVN stack on Lamp
+  * Migrate to jest for front-end testing
+  * Containerise server
+  * Write API documentation
+* Bugs after re-prioritisation:
+  * Use naming convention
+  * Fix ts types
+  * Add visual hints to sign-up
+  * Change password rules to use RE
+  * Fix front-end error handling
+
+
+***
+
 ### Sprint Review
 ### Sprint Retrospective
 ### Daily Scrum
