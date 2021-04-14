@@ -143,7 +143,7 @@ _Time:_ 18h00-19h30
 
 _Attendees:_
 
-Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes
+Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda**
 
