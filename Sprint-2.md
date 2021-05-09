@@ -3,7 +3,25 @@
 
 [User Stories](#user-stories)
 
-[Use Case Diagram](#use-case-diagram)
+[Architecture Diagrams](#architecture-diagrams)
+
+&nbsp; &nbsp; [Logical View](#logical-view)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [State Diagram](#state-diagram)
+
+&nbsp; &nbsp; [Development View](#development-view)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Component Diagram](#component-diagram)
+
+&nbsp; &nbsp; [Physical View](#physical-view)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Deployment Diagram](#deployment-diagram)
+
+&nbsp; &nbsp; [Process View](#process-view)
+
+&nbsp; &nbsp; &nbsp; &nbsp; [Sequence Diagram](#sequence-diagram)
+
+&nbsp; &nbsp; [Use Case Diagram](#use-case-diagram)
 
 [Minutes](#minutes)
 
