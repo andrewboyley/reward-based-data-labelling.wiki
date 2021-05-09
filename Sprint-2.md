@@ -102,7 +102,33 @@ As a user who has just entered the page i will be able to see about the website 
 
 ***
 
-## Use Case Diagram
+## Architecture Diagrams
+
+### Development View
+
+#### Component Diagram
+
+![Component Diagram](https://drive.google.com/uc?export=view&id=1MkkPSqedNzixIHqMZQMiMsPqCig-ir9g)
+
+### Logical View
+
+#### State Diagram
+
+![State Diagram](https://drive.google.com/uc?export=view&id=1MrbxH2O8oGemLehEu8Qv4x52wnmCe8Vw)
+
+### Physical View
+
+#### Deployment Diagram
+
+![Deployment Diagram](https://drive.google.com/uc?export=view&id=17Z0pOXOHB1cAi4lAkz4OzG8WXmtN3Y38)
+
+### Process View
+
+#### Sequence Diagram
+
+![Sequence Diagram](https://drive.google.com/uc?export=view&id=1u_atuVzmDOy0MEI662lYgSqp0lpdEORS)
+
+### Use Case Diagram
 
 ![Use Case Diagram](https://drive.google.com/uc?export=view&id=18MmGCOplvarJEPd7gfLLXCgNEowdEmQ6)
 
