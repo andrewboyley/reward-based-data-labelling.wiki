@@ -65,10 +65,7 @@ As a user, I would like to upload the images, so that they can be submitted as p
 
 **Acceptance Criteria**
 * Have an area where uploaded files are reflected.
-* Be able to upload files by selecting files/folder.
-* Have a button that shows the file explorer where files can be selected.
 * Reflect the images as part of the job once uploaded.
-* Be able to remove uploaded images.
 
 <br />
 
