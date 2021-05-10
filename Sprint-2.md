@@ -102,7 +102,7 @@ As a user, I would like to be able to view a list of available jobs in the home 
 <br />
 
 ## 6.
-As a user who has just entered the page i will be able to see about the website as well as go to the login or signup page so that i can learn about the website as well as sign-up or login.
+As a user who has just arrived on the website, I will be able to read about the purpose of the website as well as go to the login or signup pages, so that I can learn about the website as well as sign-up or login.
 
 **Acceptance criteria**
 * Be able to go to the sign-up page
