@@ -92,11 +92,11 @@ As a logged in user, I would like to view a description of a job in more detail 
 <br />
 
 ## 5.
-As a user I would like to be able to view a list of available, accepted and posted  jobs in the home screen so that I may view more information about the jobs as well as the jobs I have accepted and and the jobs I may want to accept
+As a user, I would like to be able to view a list of available jobs in the home screen so that I may view more information about the jobs as well as the jobs I may want to accept
 
 **Acceptance Criteria**
-* Have navigation between available, accepted and posted jobs
-* Card views containing summarized  job details present to show the user
+* Have navigation to available jobs
+* Card views containing summarised job details present to show the user
 * Users should be able to click on cards to view cards in greater detail
 
 <br />
