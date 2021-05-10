@@ -76,20 +76,17 @@ As a user, I would like to be able to add labels to the images that I have uploa
 * Have a field that allows you to add labels
 * Have a button that submits that label
 * The label is reflected as part of a list once added (pills)
-* The user should be able to submit a label by pressing enter
-* The labels should be contained within the components data as an array
+* The user should be able to track a label by pressing enter
 
 <br />
 
 ## 4.
-As a logged in user I would like to view a description of a job in more detail so that I can find out more about the job
+As a logged in user, I would like to view a description of a job in more detail so that I can find out more about the job
 
 **Acceptance tests**
 * Job title present
 * Description of job present
-* Possible labels to label the images shown(?)
 * Options to accept/request the job available
-* Option to go back to job list present
 * The page is mobile responsive
 
 <br />
