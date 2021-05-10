@@ -373,6 +373,49 @@ Next sprint
 ***
 
 ### Sprint Retrospective
+
+_Date:_ 10 May 2021
+
+_Time:_ 10h00 - 11h00
+
+_Attendees:_ 
+James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
+
+**Agenda:** 
+
+* what went well
+* what went badly
+* how to improve what went badly in the future
+
+**Summary**
+
+What went well
+
+* the network manager was made to make everyone's life easier
+* Good progress was made
+* we gave ourselves less work this time - I think it was a doable amount for the time frame, as a result we settled into our roles a bit better
+* That everyone could still ask for help and everyone was willing to help where they could
+* API docs are a lifesaver
+
+What went badly
+
+* we merged late
+* members are not vocalizing the amount of work they have left before the end of the sprint so everything is concertinad
+* not merging often enough or early on enough
+* considering the deadline the final final deadline
+* Daily scrum became a formality instead of actually communicating
+* Not committing and pushing frequently, it left a lot of functions unavailable
+* Not doing the testing correctly
+
+How to do better in future
+
+* Daily scrum every 2 days (@ 10:00)
+* Deadline by client meeting, not the tutor meeting
+* Have a more back-end focused approach (so it is available)
+* TDD properly
+
+***
+
 ### Daily Scrum
 
 **12 April 2021**
