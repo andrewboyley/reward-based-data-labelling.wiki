@@ -147,6 +147,69 @@ Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo,
 
 #### **Summary**
 
+* No need to edit/modify epics - they still contain all the high-level functionality
+* Item re-added to backlog form Sprint 1:
+  * compress/normalise images before upload
+  * Be able to upload folders of images/ removed images from image uploader
+  * Add labels to job and view job labels
+* New items added to the backlog:
+  * Refactor all networking to use the Manager
+  * Add back functionality to viewJobs
+  * Display job reward
+  * Back end token management
+  * Front-end session management
+  * Display correct nav items based on user state
+  * View a single image + details in a job
+  * Display message if no available jobs
+  * Divide a job into batches
+  * Add a token in-game currency
+  * Able to earn reward
+  * Fulfil a job
+  * Include job/batch difficulty rating - ML/heuristic
+  * Use tokens to buy already-labelled datasets
+  * Create user rating/job feedback
+* Order of the backlog (stories) after re-prioritisation (and breaking down into PBIs):
+  * compress/normalize images before upload
+  * Add back functionality to viewJobs (maybe)
+  * Be able to upload folders of images/ removed images from imageuploader
+  * Add labels to job and view job labels
+  * Display job reward
+  * Accept a job
+  * Add a dashboard
+  * Back end token management
+  * Front-end session management
+  * Display correct nav items based on user state
+  * View a single image + details in a job
+  * Divide a job into batches
+  * Add a token in-game currency
+  * View the status of jobs that I posted
+  * Able to earn reward
+  * ADD A DARK MODE
+  * Include control data in uploaded data
+  * Ability to update profile
+  * Have the ability to view the page on mobile devices (responsive)
+  * Have content that can only be viewed by logged in users
+  * Ability to signup/login with google/github account
+  * Reset Forgotten Password
+  * Have tabs to navigate the site internally
+  * Have ability to browse as guest
+  * Link sessions across tabs/pages
+  * When labelling, have real-time updates to DB
+  * Add support for offline functionality
+  * Stay logged in
+  * Be able to search for jobs
+  * Add job expiration dates
+  * Add filter section to home dashboard
+  * Fulfil a job
+  * Include job/batch difficulty rating - ML/heuristic
+  * Use tokens to buy already-labelled datasets
+  * Create user rating/job feedback
+* Tasks after re-prioritisation:
+  * Refactor all networking to use the Manager
+* Bugs after re-prioritisation:
+  * Display message if no available jobs
+  * Fix ts types
+  * Change password rules to use RE
 
 
 
