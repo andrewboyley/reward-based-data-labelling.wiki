@@ -1,4 +1,4 @@
-# Sprint 2
+# Sprint 3
 <br/>
 
 [User Stories](#user-stories)
