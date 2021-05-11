@@ -82,13 +82,13 @@
 ## Minutes
 ### Sprint Planning
 ### Meeting With Client
-_Date:_ 
+_Date:_ 7 May 2021
 
-_Time:_ 
+_Time:_ 13h30-14h00
 
 _Attendees:_
 
-Jiahao Huo, Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes
+Jiahao Huo, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda**
 
@@ -98,8 +98,19 @@ Jiahao Huo, Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Lu
 #### **Summary**
 
 This sprint he's looking to see:
+* Create a job
+* Accept a job
+* Access control and correct authentication
+* 3 tabs of jobs in a dashboard (mine, available, currently working on) --- PRIORITY
+* Show corresponding labels for the correct image
+* When people login they should be able to view their profile to see what they have accepted (part of dashboard)
 
 In the future he's be interested to see:
+* Also need to divide job into batch - show credits on create job
+* Quality assurance is a problem way down the line - it’s like a side feature
+* Possibly include reward
+* Possibly include money
+* Possibly include difficulty - can for now just be indicated by the description and assume people have common sense and will only accept the job if they know how to do it
 
 
 ### Meeting Without Client
