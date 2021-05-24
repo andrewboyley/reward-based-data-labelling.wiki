@@ -44,10 +44,86 @@
 
 ## User Stories
 
+# 1.
+
+As a developer, I want to be able to store the images efficiently so that storage space in the backend won’t fill up as quickly.
+
+**Acceptance Criteria**
+
+* Scale down the dimensions of the image if they are exceeding a limit
+* Compress the images if the file size exceeds a limit
+
+# 2.
+
+As a user I want to be able to upload folders and delete images so that uploading multiple images is easier and I can remove images I don’t want.
+
+**Acceptance Criteria**
+
+* Upload a folder and display all the images in it
+* Remove images that are selected
+
+# 3.
+
+As a logged in user I would like to see which labels are options for a particular labeling job so that I can access whether or not I am capable of completing it.
+
+**Acceptance criteria**
+
+* Labels viewable as part of job
+* Labels match labels in DB
+
+# 4.
+
+As a labeller I would like to know what my reward is  for labelling a particular batch of images so that I can decide if it is worth my while
+
+**Acceptance criteria**
+
+* ui element for uploading job reward
+* add job reward to db as part of job
+
+# 5.
+
+As a logged-in user, I would like to be able to accept a job from a grid so that I will be able to complete the job
+
+**Acceptance Criteria**
+* have a button to accept my chosen job
+
+# 6.
+
+As a logged in user, I want to be able to see a dashboard of a preview list of my jobs (that I uploaded), jobs I can accept (available jobs), and jobs I have accepted so that I can quickly view the statuses of and access various job types.
+
+As a logged out user, I want to be able to see a dashboard of available jobs so that I can see potential labelling opportunities.
+
+**Acceptance criteria**
+
+* Display a list preview of jobs I uploaded
+* Display a list preview of jobs I can accept
+* Display a list preview of jobs I have accepted
+* Ability to view all jobs from each category
+* Mobile Responsive
+
+# 7.
+
+As a developer, I want the backend to be able to generate session tokens so that I can make network requests which are unique to a specific account
+
+**Acceptance Criteria**
+* An API endpoint that can return a JWT
+
+# 8.
+
+As a user, I would like the app to know when I’m logged in so that I can see content unique to my account
+
+**Acceptance Criteria**
+
+* A cookie is saved to show the session
+* The Vuex store saves session information
+* JWT token is added to subsequent network requests
+* The frontend calls the API to get the token
 
 ***
 
 ## Architecture Diagrams
+
+In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-yTv0uapi6nhVDO8Cn?usp=sharing
 
 ### Development View
 
