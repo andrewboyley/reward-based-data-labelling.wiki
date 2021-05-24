@@ -236,7 +236,7 @@ _Date:_ 21 May 2021
 _Time:_ 13h00-13h30
 
 _Attendees:_ 
-Jiahao Huo, Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
+Jiahao Huo, Alex Vogt, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda:** 
 
@@ -289,12 +289,12 @@ Not priority (but would be nice)
 
 ### Sprint Retrospective
 
-_Date:_ 
+_Date:_ 24 May 2021
 
-_Time:_ 
+_Time:_ 10h00-10h30
 
 _Attendees:_ 
-James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
+James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks, Alex Vogt
 
 **Agenda:** 
 
@@ -305,16 +305,21 @@ James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kru
 **Summary**
 
 What went well
-
-
+* learnt a lot about auth
+* everyone seems to have made good progress this scrum
+* Daily Scrum in-person meetings (they kept me feeling in touch with the whole project)
+* The new sprint deadline being the friday
+* Working together and helping one another
+* decent communication
+* nothing felt too rushed
 
 What went badly
-
-
+* Tests
+* Large workload
 
 How to do better in future
-
-
+* could vocalize what we need to have done by the end of the sprint more in the daily scrum meetings still
+* smaller workload
 
 ***
 
