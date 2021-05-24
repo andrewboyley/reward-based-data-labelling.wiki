@@ -52,30 +52,33 @@
 ### Development View
 
 #### Component Diagram
-
-![Component Diagram]()
+![Component Diagram](https://drive.google.com/uc?export=view&id=1HQ4By4cUQt70a-Pf0ozjNsLhMUcZbpP_)
 
 ### Logical View
 
 #### State Diagram
 
-![State Diagram]()
+![State Diagram](https://drive.google.com/uc?export=view&id=)
 
 ### Physical View
 
 #### Deployment Diagram
 
-![Deployment Diagram]()
+![Deployment Diagram](https://drive.google.com/uc?export=view&id=1_P0cv8O3BetG2Vb-pMU10cZC2QxA_sca)
 
 ### Process View
 
 #### Sequence Diagram
 
-![Sequence Diagram]()
+![Sequence Diagram](https://drive.google.com/uc?export=view&id=1zBSFLpgFmMUY-aO0J65grW3wq4AFwvdD)
 
 ### Use Case Diagram
 
 ![Use Case Diagram](https://drive.google.com/uc?export=view&id=1u1FPCRX6P75e3X1mtZJAI5cJD7GvgejL)
+
+### Activity Diagram
+
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1Ud2_Tbu6CX_bVJhugnks1-wTJcmQnnd9)
 
 ***
 
