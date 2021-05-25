@@ -144,10 +144,86 @@ The Tasks identified for completion:
 
 ### Backlog Refinement
 
+_Date:_ 25 May 2021
 
+_Time:_ 12h00-13h00
 
+_Attendees:_
 
+Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Joshua Wacks
 
+**Agenda**
+
+* Items re-added from sprint 3 to the backlog
+* Adding any new items to the product backlog
+* Reorganising the product backlog by importance
+  * after
+
+#### **Summary**
+
+* No need to edit/modify epics - they still contain all the high-level functionality
+* Item re-added to backlog form Sprint 3:
+  * Display correct nav items based on user state
+  * Refactor job model to include item aggregation
+* New items added to the backlog:
+  * Tabs instead of a split screen
+  * Possibly have a swipe system to move from job to job on mobile
+  * On an accepted job hide the accept job button
+  * Preview of the images (pill top left)
+  * Label Job
+  * An option for giving up a job
+  * Accept job when logged out should direct to the login page
+  * As users accept jobs, we update the number of people who can still accept jobs
+* Order of the backlog (stories) after re-prioritisation (and breaking down into PBIs):
+  * Display correct nav items based on user state
+  * Refactor job model to include item aggregation
+  * Implement front end authentication
+  * Implement back end authentication
+  * Associate created jobs with current user
+  * As users accept jobs, we update the number of people who can still accept jobs
+  * On an accepted/authored job hide the accept job button
+  * Assign labels to images
+  * Add ability to start/continue/exit a job
+  * Indicate unlabelled images to user (in a job)
+  * An option for giving up a job
+  * Implement Mongo Change Streams
+  * Accept job when logged out should direct to the login page
+  * Track percentage of a job completed
+  * Ability to edit your own posted jobs
+  * View a single image + details in a job
+  * Include control data in uploaded data
+  * Tabs instead of a split screen
+  * Divide a job into batches
+  * Preview of the images (pill top left)
+  * Add a token in-game currency
+  * View the status of jobs that I posted
+  * Possibly have a swipe system to move from job to job on mobile
+  * Able to earn reward
+  * ADD A DARK MODE
+  * Ability to update profile
+  * Have the ability to view the page on mobile devices (responsive)
+  * Have content that can only be viewed by logged in users
+  * Ability to signup/login with google/github account
+  * Reset Forgotten Password
+  * Have tabs to navigate the site internally
+  * Have ability to browse as guest
+  * Link sessions across tabs/pages
+  * When labelling, have real-time updates to DB
+  * Add support for offline functionality
+  * Stay logged in
+  * Be able to search for jobs
+  * Add job expiration dates
+  * Add filter section to home dashboard
+  * Include job/batch difficulty rating - ML/heuristic
+  * Use tokens to buy already-labelled datasets
+  * Create user rating/job feedback
+  * View past jobs 
+* Tasks after re-prioritisation:
+  * None
+* Bugs after re-prioritisation:
+  * TESTING!!
+  * Fix ts types
+  * Change password rules to use RE
 
 ***
 
