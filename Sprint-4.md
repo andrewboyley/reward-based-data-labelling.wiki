@@ -113,12 +113,15 @@ Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Josh
 
 This sprint he's looking to see:
 * State management
+* Associate actions with a specific user
 * Actual labelling
   * Interface with image - checkbox fashion
   * Light up if not chosen
 
 In the future he's be interested to see:
 * Giving up a job
+* Tabs instead of a split screen
+* Possibly have a swipe system to move from job to job on mobile
 
 
 ### Meeting Without Client
