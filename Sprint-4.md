@@ -125,12 +125,13 @@ In the future he's be interested to see:
 
 
 ### Meeting Without Client
-_Date:_ 
+_Date:_ 25 April 2021
 
-_Time:_ 
+_Time:_ 18h00-19h00
 
 _Attendees:_
 
+James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda**
 
@@ -142,10 +143,23 @@ _Attendees:_
 Particular mention was made to resolve any outstanding issues from GitHub Issues.
 
 The User Stories identified for completion:
-
+* Display correct nav items based on user state
+  * When logged in, have ability to logout (linked to auth)
+* Refactor job model to include item aggregation
+* Create a mock API
+  * Mock httpClient
+  * Mock each api module
+* Create a mock of the vuex store
+  * Mock user module
+  * Mock job module 
+* Implement front end authentication
+* Implement back end authentication
+* On an accepted/authored job hide the accept job button
+* Associate created jobs with current user
+* As users accept jobs, we update the number of people who can still accept jobs
 
 The Tasks identified for completion:
-
+* Robust testing
 
 ***
 
