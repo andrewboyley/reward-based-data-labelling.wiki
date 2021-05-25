@@ -246,7 +246,7 @@ Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo,
 #### **Summary**
 
 * No need to edit/modify epics - they still contain all the high-level functionality
-* Item re-added to backlog form Sprint 1:
+* Item re-added to backlog form Sprint 2:
   * compress/normalise images before upload
   * Be able to upload folders of images/ removed images from image uploader
   * Add labels to job and view job labels
