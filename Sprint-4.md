@@ -96,12 +96,13 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ## Minutes
 ### Sprint Planning
 ### Meeting With Client
-_Date:_ 
+_Date:_ 21 May 2021
 
-_Time:_ 
+_Time:_ 13h30-14h00
 
 _Attendees:_
 
+Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda**
 
@@ -111,10 +112,13 @@ _Attendees:_
 #### **Summary**
 
 This sprint he's looking to see:
-
+* State management
+* Actual labelling
+  * Interface with image - checkbox fashion
+  * Light up if not chosen
 
 In the future he's be interested to see:
-
+* Giving up a job
 
 
 ### Meeting Without Client
