@@ -250,16 +250,17 @@ Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Jo
 
 ### Sprint Review
 
-_Date:_ 
+_Date:_ 4 June 2021
 
-_Time:_ 
+_Time:_ 13h00-13h30
 
 _Attendees:_ 
 
+Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Jiahao Huo
+
 **Agenda:** 
 
-* Showing him the things he requested:
-
+* Showing him the things he requested
 * Anything he wants to change
 * Anything new he wants to add
 * Anything he wants to remove
@@ -269,18 +270,24 @@ _Attendees:_
 Discussed functionality implemented
 
 * Showing him the things he requested:
-
+  * Authentication
+  * Uploading many (like 50) images
+  * Accept button not visible when a job cannot be accepted by the logged in user
+  * Login and Register no longer visible when logged in
 * Anything he wants to change
-
+  * Make plus button create job so that its easier to know what it does
+  * Should not have unavailable jobs in the available job column --bug
 * Anything new he wants to add
-
+  * Nothing on the current screens
 * Anything he wants to remove
+  * Nothing on the current screens
 
 Next sprint
-
+* Labelling
 
 Not priority (but would be nice)
-
+* Tabs instead of split screen
+* Make plus button create job so that its easier to know what it does
 
 ***
 
@@ -311,3 +318,221 @@ How to do better in future
 ***
 
 ### Daily Scrum
+
+Today we were marked and had meetings in preparation for the upcoming sprint
+
+Luka Zatezalo — 25/05/2021
+
+@dev is it okay with everyone if we start the sprint planning a little earlier like 5 pm ?
+
+Je-Mé — 25/05/2021
+
+That might be a bit difficult for me - it's chore time at my house
+
+Luka Zatezalo — 25/05/2021
+
+if it is at 6 i might have to leave a little early if it goes on to long
+
+Je-Mé — 25/05/2021
+
+when do you need to leave?
+
+Luka Zatezalo — 25/05/2021
+
+okay nevermind
+
+itll actually be fine
+
+6 is perfect for me:sweat_smile:
+
+Joshua Wacks(2143116) — 25/05/2021
+
+I am busy from 5-6pm this evening
+
+Je-Mé — 25/05/2021
+
+Okay I think this resolved itself then :joy:
+
+Je-Mé — 25/05/2021
+
+Today we had a meeting to determine the tasks we need to do and assign them to people - 
+now that we all have tasks from tomorrow we can do a proper daily scrum
+
+Je-Mé — 26/05/2021
+
+@dev since we decided not to do the in person meeting today, we need to scrum today via text
+
+Ireton Liu — 27/05/2021
+
+in person meeting today ?
+
+Je-Mé — 27/05/2021
+
+Well usually it's mon, wed, fri
+
+Ireton Liu — 27/05/2021
+
+ah okay
+
+Je-Mé — 27/05/2021
+
+Both yesterday and today I was working on my hide accept button and my reduce remaining labellers tasks. I have left the hide accept button for now because it relies on the ID of the user and it's going to need to be redone once the token stuff is working, the other one is on its way though. I'm having a bit of a problem with selective rendering (something I need to do for both tasks). I've narrowed it down to the render happening before the async job module stuff is called in the mounted section and my selective rendering depending on that stuff called in the function. I'm not sure if there is a way around that but I'll keep looking.
+
+James Alence — 27/05/2021
+
+today I was busy with other work, tomorrow I will start looking into creating the mock store
+
+Luka Zatezalo — 27/05/2021
+
+today i also really didnt get much done
+
+Joshua Wacks(2143116) — 28/05/2021
+
+I have been very busy with CGV, but will begin with job aggregation soon
+
+William Hill — 28/05/2021
+
+I haven't really been able to get much done up till now - cgv is quite demanding. As soon as 
+the beta is done, I will crank SD
+
+Luka Zatezalo — 28/05/2021
+
+been busy with other projects and tests so SD work has been slow planning on catching up soon
+
+Je-Mé — 28/05/2021
+
+Yesterday I was struggling on my problem of selectively displaying things due to the order of the calls. In the meeting today I received some suggestions that I will try and implement today
+
+Ireton Liu — 28/05/2021
+^
+
+Alex Vogt — 28/05/2021
+
+i didnt do anything as i was not sure what  my tasks were, but they were clarified in the meeting today, and today i will get started on my work
+
+James Alence — 29/05/2021
+
+Nothing from me today will try get stuff done soon
+
+Luka Zatezalo — 29/05/2021
+
+^
+
+Joshua Wacks(2143116) — 31/05/2021
+
+@dev Did we have a meeting today?
+
+Today I will look into getting my item aggregation done
+
+William Hill — 31/05/2021
+
+Still nothing much for me, I have been working on ideas for implementing the mock API and I'm pretty sure I'm on the right track. Currently struggling with time management and getting all the projects done on time
+
+Ireton Liu — 31/05/2021
+
+same with me here
+
+Je-Mé — 31/05/2021
+
+I have improved the coverage of the jobs tests and have found a way to hide a particular job based on criteria from the job. I think I'll change it to just having the accept button hidden and still leave the job viewable so that they don't disappear into the aether
+
+James Alence — 31/05/2021
+
+same with me
+
+Luka Zatezalo — 31/05/2021
+
+sorry i didnt come i slept through my alarm :sweat: , havent done much yet but will continue working on testing tomorrow
+
+Je-Mé — 31/05/2021
+
+All good. I know you guys have all been hitting your other subjects hard
+
+Alex Vogt — 31/05/2021
+
+today i will continue with the testing today, i started yesterday on the tests and they going 
+pretty okay
+
+Je-Mé — 31/05/2021
+
+Has your coverage improved
+
+William Hill — 02/06/2021
+
+@dev Let's all agree to have all the bugs and functionality working for the Sprint Review on 
+Friday. We should aim to be done by tomorrow evening so we can merge and handle any errors that crop up. If you have done your functionality, then please focus on your tests. We need an 80% coverage overall by Monday
+
+Andrew Boyley — 02/06/2021
+
+Today, Ireton and I worked on resolving the Vuex bugs regarding the auth
+
+Je-Mé — 02/06/2021
+
+How far away do you think we are from refactoring the code to fit the new changes
+
+Andrew Boyley — 02/06/2021
+
+Planning on doing it tomorrow
+
+Je-Mé — 02/06/2021
+
+Perfect
+
+James Alence — 02/06/2021
+
+Worked on tests for login today and used it to try mock the vue store
+
+Joshua Wacks(2143116) — 02/06/2021
+
+Today I fixed up the image aggregation , I just need someone to help me add the right API call to use the image aggregation
+
+Je-Mé — 02/06/2021
+
+Today I tried to improve the test coverage in create job and unfortunately did not succeed
+
+Ireton Liu — 02/06/2021
+
+Today i worked with andrew to fix some bugs with auth, i also fixed my coverage  on imageuploader
+
+James Alence — 02/06/2021
+
+got the store tests working now
+
+Ireton Liu — 02/06/2021
+
+Ah shit, we made some changes to how the store is implemented to get the Auth stuff working
+
+Luka Zatezalo — 02/06/2021
+
+:rofl:
+
+Ireton Liu — 03/06/2021
+
+Can we work through it over the weekend together after things are finalised @James Alence
+
+James Alence — 03/06/2021
+
+no problem, shouldnt be too bad
+
+Luka Zatezalo — 03/06/2021
+
+Started working on tests for the app bar then got hit with the shed :rofl:
+
+So will have to continue that tomorrow
+
+Luka Zatezalo — 03/06/2021
+
+planning on continuing some testing with james and try finish my user story
+
+William Hill — 03/06/2021
+
+Yesterday, I id quite a bit of research into mocking apis. Today, I'm going to try and 
+implement some of that
+
+Joshua Wacks(2143116) — 03/06/2021
+
+Today, I will create a call to get images by imageID
+
+Je-Mé — 03/06/2021
+
+Yesterday I was trying to figure out how the store works so that I can implement my task in a less hacky way, I'm going to try and meet with James later to sort that out
