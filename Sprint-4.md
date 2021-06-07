@@ -83,7 +83,21 @@ As a user, I want only the relevant navigation menu items to be displayed to me 
 
 # 4.
 
+As a user I would like to know if there are still slots available for accepting a job so that jobs don’t get overfilled.
 
+**Acceptance Criteria**
+
+* When a job is full it does not accept any more people
+* When a person accepts a job it updates how many people can still accept the job
+
+# 5.
+
+As a user, I would like the accept button to be hidden for a job if I have already accepted/created it so that I don’t have superfluous components on my screen.
+
+**Acceptance Criteria**
+
+* I do not see the accept button on a job when I have already accepted it
+* I do not see the accept button on a job when I was the creator of a job
 
 ***
 
