@@ -114,7 +114,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Class Diagram
 
-![Class Diagram](https://drive.google.com/uc?export=view&id=138GauVOlmU1NXv8NAc6oPzdRA4slVSFk)
+![Class Diagram](https://drive.google.com/uc?export=view&id=1i-PyDYgeDuKcYopBTLxI7ROrBzpEvwI-)
 
 #### State Diagram
 
@@ -130,11 +130,11 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Activity Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1Ud2_Tbu6CX_bVJhugnks1-wTJcmQnnd9)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1gIkd02IwtCLU-1K6SpI89BZxAefkWgxJ)
 
 #### Sequence Diagram
 
-![Sequence Diagram](https://drive.google.com/uc?export=view&id=1zBSFLpgFmMUY-aO0J65grW3wq4AFwvdD)
+![Sequence Diagram](https://drive.google.com/uc?export=view&id=1wa2xI0ievtCkr65PFi3HrALo6Cy2M259)
 
 ### Use Case Diagram
 
@@ -342,11 +342,13 @@ Not priority (but would be nice)
 
 ### Sprint Retrospective
 
-_Date:_ 
+_Date:_ 7 June 2021
 
-_Time:_ 
+_Time:_ 10h00-10h30
 
 _Attendees:_ 
+
+Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Joshua Wacks
 
 **Agenda:** 
 
@@ -357,11 +359,27 @@ _Attendees:_
 **Summary**
 
 What went well
-
+* we completed the right amount of content for the marking for the fourth sprint in a row
+* we all pull together at the end to make sure that we get things sorted (even if it was going a bit awry before)
+* Seeing our project come to life
+* Set a good amount of work for this sprint
+* Setup a peer coding type thing as at this stage it's hard to understand everyone else's code while trying to implement new things
+* Worked together to get testing up to par
+* How conservative we were with our scope this sprint.
 
 What went badly
+* I think work for the sprint started a bit late (but I understand why so I don't have a real problem)
+* We weren't very clear about who would be testing what until quite late in the game
+* Not a lot of time for SD
+* That we still left quite a bit till the last minute (not sure what else we could have done though)
+* Because we left it till the last minute, communication plummeted
+* How disorganized we were with time management in terms of this sprint and other assignments
+* Confusion around who was doing what
 
 How to do better in future
+* don't think there's much, maybe just asking more questions sooner
+* being more vocal on what tests need to be done far in advance to deadline
+* communication could still be improved between peoples code that depended on other peoples work
 
 
 ***
