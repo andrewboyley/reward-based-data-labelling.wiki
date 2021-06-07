@@ -48,6 +48,41 @@
 
 ## User Stories
 
+# 1.
+
+As a logged in user, I would like to use my JWT to make authenticated requests for my data so that I can perform different actions and access this data securely.
+
+**Acceptance Criteria**
+
+* Add JWT to all requests
+* Manage Vuex auth
+* Redirect to login page if attempt to make unauthorised action
+* Remove JWT when logout
+
+# 2.
+
+As a logged out user, I would like to retrieve a JWT from the server so that I can access my personal content and perform authenticated actions.
+
+**Acceptance Criteria**
+
+* All tests for the server should return the JWT instead of the _id
+* Ability to translate a JWT to a user's id 
+* Ability to verify a JWT
+* Ability to issue a JWT
+
+# 3.
+
+As a user, I want only the relevant navigation menu items to be displayed to me so that I am not able to perform actions for which I am not authorised (and be unnecessarily redirected).
+
+**Acceptance Criteria**
+
+* It must show the sign_up or login in button if I'm logged out.
+* It must  not show the sign_up or login in button if I'm logged in.
+* It must show the create_job button as a logged in user.
+* It must not show the create_job button as a logged out user.
+
+# 4.
+
 
 
 ***
