@@ -108,7 +108,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ### Development View
 
 #### Component Diagram
-![Component Diagram](https://drive.google.com/uc?export=view&id=1HQ4By4cUQt70a-Pf0ozjNsLhMUcZbpP_)
+![Component Diagram](https://drive.google.com/uc?export=view&id=1Z-yFfkjtfarO-3t_OAkb2vkCLQPTsDmB)
 
 ### Logical View
 
