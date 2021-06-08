@@ -72,7 +72,7 @@ As a logged-in user, I want to be able to view personalised data so that I can h
 
 **Acceptance Tests**
 
-* As a logged-in user, I want to be able to view personalised data so that I can have a personalised expression.
+* As a logged-in user, I want to be able to view personalised data so that I can have a personalised experience.
 
 * As a user I want to be able to view my personalised content on a mobile device so that I can still use the site effectively.
 
