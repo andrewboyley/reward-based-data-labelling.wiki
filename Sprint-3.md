@@ -201,9 +201,9 @@ In the future he's be interested to see:
 
 
 ### Meeting Without Client
-_Date:_ 
+_Date:_ 10 May 2021
 
-_Time:_ 
+_Time:_ 12h00-13h00
 
 _Attendees:_
 
@@ -219,10 +219,20 @@ Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo,
 Particular mention was made to resolve any outstanding issues from GitHub Issues.
 
 The User Stories identified for completion:
-
+* Front-end session management
+* Back end token management
+* Add a dashboard
+* Display job reward
+* Add labels to job and view job labels
+* Be able to upload folders of images/ removed images from imageuploader
+* Add back functionality to viewJobs
+* compress/normalize images before upload
 
 The Tasks identified for completion:
+* Refactor all networking to use the Manager
 
+The Bugs identified for completion:
+* Display message if no available jobs
 
 ***
 
@@ -236,7 +246,6 @@ _Attendees:_
 Alex Vogt, James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
 
 **Agenda**
-
 
 * Items re-added from sprint 2 to the backlog
 * Adding any new items to the product backlog
