@@ -48,35 +48,33 @@
 As a logged-in user, I would like to be able to create a job by filling in the required fields so that I would be able to submit it for other users to see.
 
 **Acceptance Criteria**
-* Have a field to upload a collection of images
-* Be able to add a title to the job
-* Be able to have the job linked to my user
-* Be able to add a description to the job
-* Have a button to submit my job once I am done filling out the info
-* Have a section where I can add labels to my data
-* Have a button that discards the job and takes me out of the create job screen
-* Must be mobile responsive
+* As a logged-in user I want to be able to upload images to a job so that labellers can label these images at some point in the future.
+* As a logged-in user I want to be able to add a title to a job so that labellers can browse the potential labelling options by title.
+* As a logged-in user I want to have jobs that I create linked to me so that there is a record of jobs that I author.
+* As a logged-in user I want to be able to add a description to a job so that labellers can read more about a job and decide if they are interested.
+* As a logged-in user I want to be able to add labels to a job so that labellers know what the potential labels are for a particular set of data, and can decide if they are interested.
+* As a logged-in user I want to be able to discard a job that I have not yet created so that jobs that I do not want to create are not submitted and I may be returned to the home screen.
+* As a logged-in user I want to be able to submit a job that I have created so that labellers can view these at some point in the future.
+* As a logged-in user I want to be able to submit a job on mobile so that I have the flexibility to do it on multiple devices.
 
 <br />
 
 ## 2.
 
-As a user, I would like to upload the images, so that they can be submitted as part of a job to be labeled in the future.
+As a logged in user, I would like to upload the images, so that they can be submitted as part of a job to be labeled in the future.
 
 **Acceptance Criteria**
-* Have an area where uploaded files are reflected.
-* Reflect the images as part of the job once uploaded.
+* As a logged-in user I want to be able to see some visual representation of an image I have uploaded on the screen so that I know which images I have uploaded.
+* As a logged-in user I want to be able to submit images along with the job that I have created so that labellers can view these at some point in the future.
 
 <br />
 
 ## 3.
-As a user, I would like to be able to add labels to the images that I have uploaded so that at some point in the future, people can check them in a radiobox-like fashion
+As a logged in user, I would like to be able to add labels to the images that I have uploaded so that at some point in the future, people can check them in a radiobox-like fashion
 
 **Acceptance Criteria**
-* Have a field that allows you to add labels
-* Have a button that submits that label
-* The label is reflected as part of a list once added (pills)
-* The user should be able to track a label by pressing enter
+* As a logged-in user I want to be able to add labels to a job so that labellers can view these at some point in the future as an indication of what the images should be labelled as.
+* As a logged-in user I want to be able to reflect my labels as part of a list so that the submitter of the job knows what they are entering.
 
 <br />
 
@@ -84,10 +82,10 @@ As a user, I would like to be able to add labels to the images that I have uploa
 As a logged in user, I would like to view a description of a job in more detail so that I can find out more about the job
 
 **Acceptance tests**
-* Job title present
-* Description of job present
-* Options to accept/request the job available
-* The page is mobile responsive
+* As a logged-in user I want to be able to view the title of a job so that I know which job I am looking at.
+* As a logged-in user I want to be able to view the description of a job in more detail so that I can find out more about it.
+* As a logged-in user I want to be able to accept/request a job so that I may complete it at some point in the future.
+* As a logged-in user I want to be able to do all of the above on mobile so that I have the flexibility to do it on more than one device.
 
 <br />
 
@@ -95,9 +93,9 @@ As a logged in user, I would like to view a description of a job in more detail 
 As a user, I would like to be able to view a list of available jobs in the home screen so that I may view more information about the jobs as well as the jobs I may want to accept
 
 **Acceptance Criteria**
-* Have navigation to available jobs
-* Card views containing summarised job details present to show the user
-* Users should be able to click on cards to view cards in greater detail
+* As a user I want to be able to navigate to the available jobs so that I may browse them.
+* As a user I want to be able to view a summarised version of jobs so that I can browse them in a more condensed format.
+* As a user I want to be able to click on a button on the card so that I can view more detail about a job.
 
 <br />
 
@@ -105,10 +103,10 @@ As a user, I would like to be able to view a list of available jobs in the home 
 As a user who has just arrived on the website, I will be able to read about the purpose of the website as well as go to the login or signup pages, so that I can learn about the website as well as sign-up or login.
 
 **Acceptance criteria**
-* Be able to go to the sign-up page
-* Be able to go the the login page
-* See a nice welcome page filled with the relevant information about the website.
-* The page is mobile responsive
+* As a user I want to be able to navigate to the signup page so that I may sign up.
+* As a user I want to be able to navigate to the login page so that I may log in.
+* As a user I want to see a welcome page so that I can view relevant information about the website.
+* As a user I want to be able to do all of the above on mobile so that I may have the flexibility of doing it on more than one device.
 
 <br />
 
