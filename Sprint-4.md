@@ -53,11 +53,9 @@
 As a logged in user, I would like to use my JWT to make authenticated requests for my data so that I can perform different actions and access this data securely.
 
 **Acceptance Criteria**
-
-* Add JWT to all requests
-* Manage Vuex auth
-* Redirect to login page if attempt to make unauthorised action
-* Remove JWT when logout
+* As a logged in user I want a token to be added to all my requests so that I may access content restricted without it.
+* As a logged out user I want to be redirected to a login page if I try to access restricted pages while logged out so that I may login
+* As a logged in user I want my token to be removed from requests so that someone else may not access my content using that token
 
 # 2.
 
@@ -65,10 +63,10 @@ As a logged out user, I would like to retrieve a JWT from the server so that I c
 
 **Acceptance Criteria**
 
-* All tests for the server should return the JWT instead of the _id
-* Ability to translate a JWT to a user's id 
-* Ability to verify a JWT
-* Ability to issue a JWT
+* As a logged out user I want a JWT to be passed around rather than my user ID so that I can interact with the system securely
+* As a logged out user I want the ability to translate a JWT to a user ID so that I can interact with the system securely
+* As a logged out user I want my JWT to be verifiable so that I can interact with the system securely
+* As a logged out user I want be able to issue a JWT so that I can interact with the system securely
 
 # 3.
 
@@ -76,19 +74,18 @@ As a user, I want only the relevant navigation menu items to be displayed to me 
 
 **Acceptance Criteria**
 
-* It must show the sign_up or login in button if I'm logged out.
-* It must  not show the sign_up or login in button if I'm logged in.
-* It must show the create_job button as a logged in user.
-* It must not show the create_job button as a logged out user.
+* As a logged out user the sign up and log in buttons must be visible so that I can login or signup
+* As a logged in user the sign up and log in buttons must not be visible so that I do not get unnecessary error messages when clicking on functionality I should not be able to access
+* As a logged out user the logout button must not be visible so that I do not get unnecessary error messages when clicking on functionality I should not be able to access
+* As a logged in user the logout button must be visible so that I can logout
 
 # 4.
 
 As a user I would like to know if there are still slots available for accepting a job so that jobs don’t get overfilled.
 
 **Acceptance Criteria**
-
-* When a job is full it does not accept any more people
-* When a person accepts a job it updates how many people can still accept the job
+* As a user I would like the system to keep track of how many people have signed up for a job so that it can know when the job is full
+* As a user I would not like to be able to accept a job that is full so that jobs do not get over full
 
 # 5.
 
@@ -96,8 +93,8 @@ As a user, I would like the accept button to be hidden for a job if I have alrea
 
 **Acceptance Criteria**
 
-* I do not see the accept button on a job when I have already accepted it
-* I do not see the accept button on a job when I was the creator of a job
+* As a user I would not like to be able to see the accept button on a job when I have already accepted it so that I don't get errors trying to access functionality I should not be able to access
+* As a user I would not like to be able to see the accept button on a job when I was the creator of a job so that I don't get errors trying to access functionality I should not be able to access
 
 ***
 
