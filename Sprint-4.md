@@ -78,6 +78,8 @@ As a user, I want only the relevant navigation menu items to be displayed to me 
 * As a logged in user the sign up and log in buttons must not be visible so that I do not get unnecessary error messages when clicking on functionality I should not be able to access
 * As a logged out user the logout button must not be visible so that I do not get unnecessary error messages when clicking on functionality I should not be able to access
 * As a logged in user the logout button must be visible so that I can logout
+* As a logged out user the create job button not must be visible so that I cannot create a job that is associated with no account
+* As a logged in user the create job button must be visible so that I create a job that is associated with my account
 
 # 4.
 
