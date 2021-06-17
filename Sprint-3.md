@@ -54,8 +54,9 @@ As a developer, I want to be able to store the images efficiently so that storag
 
 **Acceptance Criteria**
 
-* Scale down the dimensions of the image if they are exceeding a limit
-* Compress the images if the file size exceeds a limit
+* As a developer I want to be able to scale down the dimensions of the image if they are exceeding a limit so that I do not clutter my database with unnecessarily large images.
+* As a developer I want to be able to Compress the images if the file size exceeds a limit so that I do not clutter my database with unnecessarily large images.
+
 
 # 2.
 
@@ -63,6 +64,7 @@ As a user I want to be able to upload folders and delete images so that uploadin
 
 **Acceptance Criteria**
 
+* As a users want to be able to Compress the images if the file size exceeds a limit ​so that I do not clutter my database with unnecessarily large images.
 * Upload a folder and display all the images in it
 * Remove images that are selected
 
