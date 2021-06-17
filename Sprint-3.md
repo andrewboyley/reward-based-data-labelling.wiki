@@ -55,7 +55,7 @@ As a developer, I want to be able to store the images efficiently so that storag
 **Acceptance Criteria**
 
 * As a developer I want to be able to scale down the dimensions of the image if they are exceeding a limit so that I do not clutter my database with unnecessarily large images.
-* As a developer I want to be able to Compress the images if the file size exceeds a limit so that I do not clutter my database with unnecessarily large images.
+* As a developer I want to be able to compress the images if the file size exceeds a limit so that I do not clutter my database with unnecessarily large images.
 
 
 # 2.
@@ -64,9 +64,8 @@ As a user I want to be able to upload folders and delete images so that uploadin
 
 **Acceptance Criteria**
 
-* As a users want to be able to Compress the images if the file size exceeds a limit ​so that I do not clutter my database with unnecessarily large images.
-* Upload a folder and display all the images in it
-* Remove images that are selected
+* As a user I want to be able to upload a folder and display all the images in it as elements on the screen so that I may see what I uploaded and may have the flexibility to upload a whole folder
+* As a user I want to be able to remove the image artifacts from my screen if I do not want to upload them so that they are not submitted along with those that may remain
 
 # 3.
 
@@ -74,24 +73,24 @@ As a logged in user I would like to see which labels are options for a particula
 
 **Acceptance criteria**
 
-* Labels viewable as part of job
-* Labels match labels in DB
+* As a logged in user I want to be able to view labels that are part of a particular job so that I may see if I am interested in labelling it
+* As a logged in user I want the labels that are part of a particular job I am viewing to be the directly pulled in from the database so that I may see the labels as they are in the database
 
 # 4.
 
-As a labeller I would like to know what my reward is  for labelling a particular batch of images so that I can decide if it is worth my while
+As a user I would like to know what my reward is for labelling a particular batch of images so that I can decide if it is worth my while
 
 **Acceptance criteria**
 
-* ui element for uploading job reward
-* add job reward to db as part of job
+* As a user I want to be able to view the reward for a particular job so that I may see if I am interested in labelling it
+* As a user I would like the uploader of a particular job to be have field to add a reward amount on create job so that I may view it on view job
 
 # 5.
 
 As a logged-in user, I would like to be able to accept a job from a grid so that I will be able to complete the job
 
 **Acceptance Criteria**
-* have a button to accept my chosen job
+* As a logged-in user I want to be accept a job using a button so that I may have it reserved for doing at some later date
 
 # 6.
 
@@ -101,18 +100,18 @@ As a logged out user, I want to be able to see a dashboard of available jobs so 
 
 **Acceptance criteria**
 
-* Display a list preview of jobs I uploaded
-* Display a list preview of jobs I can accept
-* Display a list preview of jobs I have accepted
-* Ability to view all jobs from each category
-* Mobile Responsive
+* As a logged in user I want to be able to view a list preview of jobs I uploaded so that I may have a record of what I uploaded
+* As a logged in user I want to be able to view a list preview of jobs I can accept so that I may have easy access to them
+* As a logged in user I want to be able to view a list preview of jobs have accepted so that I may have easy access to them
+* As a logged out user I want to be able to view a of available jobs so that I can see potential labelling opportunities
+* As a user I want to be able to do all of the above so that I may have the flexibility to do it on more than one device
 
 # 7.
 
 As a developer, I want the backend to be able to generate session tokens so that I can make network requests which are unique to a specific account
 
 **Acceptance Criteria**
-* An API endpoint that can return a JWT
+* As a developer I want an API endpoint that can return a JWT so that there is authentication on the site
 
 # 8.
 
@@ -120,10 +119,8 @@ As a user, I would like the app to know when I’m logged in so that I can see c
 
 **Acceptance Criteria**
 
-* A cookie is saved to show the session
-* The Vuex store saves session information
-* JWT token is added to subsequent network requests
-* The frontend calls the API to get the token
+* As a user I want a cookie is saved so that the session can be shown
+* As a user I want an internal store (the vueX store) to store session information so that my token (JWT) can be attached to the relevant requests and allow me to access functionality restricted to logged in users
 
 ***
 
