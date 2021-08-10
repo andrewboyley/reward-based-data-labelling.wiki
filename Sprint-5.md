@@ -1,4 +1,4 @@
-# Sprint 4
+# Sprint 5
 <br/>
 
 [User Stories](#user-stories)
@@ -131,13 +131,13 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ## Minutes
 ### Sprint Planning
 ### Meeting With Client
-_Date:_ 21 May 2021
+_Date:_ 6 August 2021
 
 _Time:_ 13h30-14h00
 
 _Attendees:_
 
-Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Joshua Wacks
+Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Joshua Wacks, Alex Vogt, Andrew Boyley, Luka Zatezalo
 
 **Agenda**
 
@@ -147,38 +147,62 @@ Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Josh
 #### **Summary**
 
 This sprint he's looking to see:
-
+* Separate labelling page
+* Pagination/batching?
 
 In the future he's be interested to see:
-
+* Batching might be more robust - more people can then work on the job, make workload more manageable + more appealing
+* Maybe offline support - do later
+* View of which jobs are done in sections for poster(progress bar) and in physical jobs for the doers of the job 
+* Recommended number of labellers later down the line
 
 
 ### Meeting Without Client
-_Date:_ 25 April 2021
+_Date:_ 18 August 2021
 
-_Time:_ 18h00-19h00
+_Time:_ 10h00-11h30
 
 _Attendees:_
 
-James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks
+James Alence, Andrew Boyley, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, Joshua Wacks, Alex Vogt
 
 **Agenda**
 
 * Identification of most important features for the sprint
 * Breaking down the identified features into sub-tasks
 
+
 #### **Summary**
 
-Particular mention was made to resolve any outstanding issues from GitHub Issues.
-
 The User Stories identified for completion:
+* Divide a job into batches
+  * Modify DB to include batch numbers
+* Assign labels to images
+  * Have an appropriate interface
+  * Modify DB so that each labeller can assign own label to an image
+  * Have a "finish" button per batch - can't change labels afterwards
+  * When "finish", only allow if all images are labelled
+* An option for giving up a job/batch
+  * User can stop a job
+  * Delete labels related to it from DB
+* Add a batch expiry time
+  * Adding a constant-period expiry time when a user accepts a job
+  * On expiry, user gives up batch, and batch is added to the pool again
+  * Inform the user of how much time they have remaining
+* Accept a batch
+  * Make a new collection managing acceptance of jobs and batches
+  * When accept a job, randomly assigned a batch
+  * When finished a batch, option to accept a another batch
+  * If user does not continue accepting batches, can accept job again from available pool
+* Save current image label when move to next item
+  * When move to next image, write the current image's label to the DB
+* Add ability to start/continue/exit a job
+  * If accepted a job, when view that job, go to labelling page
+* Track percentage of a job completed
+ * Labeller should see progress completed of batch
+ * Author should see total progress complete
+* Accept job when logged out should direct to the login page
 
-
-The Tasks identified for completion:
-
-The bugs 
-
-***
 
 ### Backlog Refinement
 
