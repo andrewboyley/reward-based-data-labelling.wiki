@@ -48,7 +48,7 @@
 
 ## User Stories
 
-# 1.
+# 1. 
 
 
 
@@ -285,13 +285,13 @@ Bugs after re-prioritisation:
 
 ### Sprint Review
 
-_Date:_ 4 June 2021
+_Date:_ 6 September 2021
 
-_Time:_ 13h00-13h30
+_Time:_ 12h00-12h30
 
 _Attendees:_ 
 
-Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Jiahao Huo
+Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Jiahao Huo, Joshua Wacks
 
 **Agenda:** 
 
@@ -305,21 +305,36 @@ Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ir
 Discussed functionality implemented
 
 * Showing him the things he requested:
+  * divide a job into batches
+  * assign labels to images
+  * giving up a job/batch + expiry of a batch
+  * accept a batch
+  * save current image label on move to next image
 * Anything he wants to change
+  * there should be a dialogue when giving up a job
+  * possibly make the expiry time longer (although not urgent)
 * Anything new he wants to add
+  * showing a cumulative reward count somewhere
 * Anything he wants to remove
-
+  * none
 
 Next sprint
+* Returning images to poster
+* Timer on thing
+* Giving rewards to the person
+* Reward accumulator on top of screen
 
 Not priority (but would be nice)
-
+* Basic quality assurance
+* Have a certain amount of labellers per image for it to be “valid” then
+  * Choose label with highest amount of choices
+  * Average the amounts
 
 ***
 
 ### Sprint Retrospective
 
-_Date:_ 7 June 2021
+_Date:_ 7 September 2021
 
 _Time:_ 10h00-10h30
 
@@ -344,3 +359,407 @@ How to do better in future
 ***
 
 ### Daily Scrum
+William Hill — 16/08/2021
+
+I didn't do much this weekend, today I'm going to sketch out the expiry system.
+
+Luka Zatezalo — 16/08/2021
+
+me too
+
+didnt do much this weekend but will start from today
+
+James Alence — 16/08/2021
+
+havent done anything since friday. today I'm going to add total batches to jobs in database 
+and test that and  what i did last week. Today I'm also going to look for more to contribute to
+
+Je-Mé — 16/08/2021
+
+On the weekend I started with testing after mapping out what the screen would look like and today I am going to get the tests functional, with the intention of making the screen tomorrow. No real problems just yet, I'm all good
+
+Joshua Wacks(2143116) — 16/08/2021
+
+Today I am going to plan out how I will implement accepting a batch.
+
+Ireton Liu — 16/08/2021
+
+Started with making the batch collection over the weekend, gonna continue with it today
+
+Andrew Boyley — 17/08/2021
+
+I set up the environment on another system today
+
+Joshua Wacks(2143116) — 17/08/2021
+
+I have not much done work on the stuff yet but I will get started shortly
+
+Je-Mé — 17/08/2021
+
+Yesterday I wrote tests for the UI and made the UI, I also write a function that captured label 
+selection input as well as the test for that. I'm going to be expanding more on the screen and testing today
+
+James Alence — 18/08/2021
+
+i guess no live meeting today? :joy:
+
+Luka Zatezalo — 18/08/2021
+
+:rofl:
+
+William Hill — 18/08/2021
+
+Today, James, Luka, and I are going to work on the "giving up a job" functionality
+
+Ireton Liu — 18/08/2021
+
+Have not done much since monday
+
+Vogt, Alex — 18/08/2021
+
+havent done much yet but im going to start today
+
+James Alence — 18/08/2021
+
+since monday I have only started familiarizing myself with the database code. Today I will 
+work with Luka and William on implementing some basic functions
+
+Je-Mé — 18/08/2021
+
+Lost track of time a little bit :joy:
+
+Je-Mé — 18/08/2021
+
+I haven't done anything new since this report. But today I'm hoping to expand the UI so it 
+looks different on different screen sizes
+
+Je-Mé — 20/08/2021
+
+Yesterday I was trying to make sure that I did tests for the places where I changed code in existing pages so that I don't mess up our code Coverage. Today I am going to continue with those tests because I didn't quite finish
+
+William Hill — 20/08/2021
+
+Yesterday, Josh and I modified accepting jobs to account for batches. Today, we are going to continue with that
+
+Joshua Wacks(2143116) — 20/08/2021
+
+William and I have completed the accepting a batch backend work, today I will adjust some logic on the front-end
+
+Je-Mé — 20/08/2021
+
+@dev we need to make a concerted effort to do this every day please, I know it's difficult to get back into, I forgot yesterday too but I don't want something small and silly like this to affect our marks
+
+Ireton Liu — 20/08/2021
+
+Have not done much yesterday, will start with implementing the frontend over the weekend
+James Alence — 20/08/2021
+
+didnt do anything yesterday or today, gonna do all the testing next
+
+Luka Zatezalo — 20/08/2021
+
+didnt really do much today either will continue work tomorrow
+
+Joshua Wacks(2143116) — 23/08/2021
+
+Can u hear me?
+
+William Hill — 23/08/2021
+
+I didn't do anything over the weekend. I don't think I'm going to be able to do much today 
+either, but I'm still continuing with the expiry times
+
+Luka Zatezalo — 23/08/2021
+
+My project wasn't working so didn't end up getting much done
+
+Je-Mé — 23/08/2021
+
+On friday and over the weekend I fixed the tests for all the places where I changes or added code and got that coverage up to 100% today I am planning to pull the real data from the batching through, as up to this point I have been using dummy data, and adjusting the tests accordingly for that
+
+Joshua Wacks(2143116) — 23/08/2021
+
+Today I am going to get the local mongo database working. Over the weekend I finished the work on the accepting a batch for the back end.
+
+Andrew Boyley — 23/08/2021
+
+Today, I am going to implement the MongoDB collection skeleton on the backend
+
+James Alence — 23/08/2021
+
+Today I'm gonna be continuing with testing
+
+Vogt, Alex — 23/08/2021
+
+Today I am going to go through the back end and get started on the progress stuff
+
+Ireton Liu — 23/08/2021
+
+Today I'm going to start unit testing the batches
+
+Ireton Liu — 24/08/2021
+
+Today I continued working on unit testing the batches
+
+Joshua Wacks(2143116) — 25/08/2021
+
+Hey guys, I won't be able to make the meeting today. But I am going to start writing tests for 
+the functions I wrote.
+
+William Hill — 25/08/2021
+
+Yesterday, @Luka Zatezalo  and I fixed how available and accepted jobs were being found 
+(for the dashboard etc.), and also implemented accepting a job initially (that doesn't follow on from a previous batch). Today, we are going to work on giving up a batch
+
+Je-Mé — 25/08/2021
+
+Yesterday I started trying to get the data to pull through to the labelling page correctly, I ran 
+into a few issues but I'm still working on it
+
+Joshua Wacks(2143116) — 25/08/2021
+
+If you run into problems, give me a shout I have some free time
+
+Je-Mé — 25/08/2021
+
+I will thank you
+
+Luka Zatezalo — 25/08/2021
+
+Will and I worked on deleting labels from batches, and removing the user from the job
+
+Je-Mé — 25/08/2021
+
+@dev don't forget daily scrum
+
+Ireton Liu — 25/08/2021
+
+Still working on unit testing the batches
+
+Ireton Liu — 26/08/2021
+
+Added a few more tests yesterday, and got some more coverage. Haven't done anything 
+today
+
+Andrew Boyley — 26/08/2021
+
+Met with Will to discuss the frontend and backend functions needed for labelling
+
+Joshua Wacks(2143116) — 26/08/2021
+
+Finished setting up the local db
+
+William Hill — 26/08/2021
+
+As Andrew said above. We also realised we would need to implement methods to actually 
+retrieve an entire batch, including image information.
+
+Je-Mé — 26/08/2021
+
+Didn't do much today will hop onto some more stuff tomorrow
+
+@James Alence @Vogt, Alex @Luka Zatezalo daily scrum
+
+Luka Zatezalo — 26/08/2021
+
+worked a little on the front end of removing jobs but didnt do much as i was catching up 
+other work i was behind
+
+James Alence — 26/08/2021
+
+didnt do anything today, just catching up with the course work iv been neglecting:yum:
+
+Vogt, Alex — 26/08/2021
+
+I have been having pc issues and have been spending all day trying to sort that out, but 
+hopefully I'll get it sorted by tomorrow morning but  not I have managed to set up on a different pc so I'll be able to continue tomorrow morning either way
+
+Joshua Wacks(2143116) — 27/08/2021
+
+@dev Is there a scrum meeting today?
+
+Je-Mé — 27/08/2021
+
+yes
+
+Je-Mé — 27/08/2021
+
+I think so?
+
+Have you guys sorted out your tut times?
+
+Joshua Wacks(2143116) — 27/08/2021
+
+For AAA?
+
+Joshua Wacks(2143116) — 27/08/2021
+
+Today I am going to continue testing and work with @Je-Mé on getting the images
+
+Luka Zatezalo — 27/08/2021
+
+today i am planning on finishing the implementation for giving up a job on the front end
+
+Je-Mé — 27/08/2021
+
+So this morning I was investigating how tot get the images for the batches and possibly the implementation of a next unlabelled image(which becomes trivial after images are gotten), if I can get some of that done today that would be helpful but it may stretch into the weekend
+I realise @Ireton Liu and @Andrew Boyley didn't hear about the soft deadline set for sunday to have the functionality finished and doing testing until the deadline so I'm just putting it here so they know
+
+Je-Mé — 27/08/2021
+
+@dev daily scrum
+
+Ireton Liu — 27/08/2021
+
+I have not done much yesterday and today, planning on finishing the frontend over the weekend
+
+James Alence — 27/08/2021
+
+havent done anything today
+
+Vogt, Alex — 28/08/2021
+
+Today I didn't do much as I had family commitments but tomorrow I'm going to need some 
+help with the back end stuff as I haven't really worked with it and I have ran into some trouble
+
+Luka Zatezalo — 29/08/2021
+
+i worked on the front end delete job today
+
+Andrew Boyley — 31/08/2021
+
+Today I worked on implementing an endpoint to update/add a label to an item in a batch
+
+Je-Mé — 31/08/2021
+
+Today I made the label page responsive and added a finish button
+
+Ireton Liu — 31/08/2021
+
+I will implement the accept next batch functionality tonight
+
+not sure if it's already done but i amended the changes i made to the accept batch/job calls 
+cause by the confusion
+
+William Hill — 31/08/2021
+
+We have already implemented a findNext function and endpoint for this. And there is also an 
+addLabeller endpoint and function for the batches. So it should just be a sequence of api 
+calls on your part
+
+Today, I fixed up some of the logic for when the Accept button is displayed. I'm going to work with Je-Mé now to implement the logic for when the label button should be displayed. And then I'm also going to add the finishing touches to the expiry time
+
+James Alence — 01/09/2021
+today I tried to help alex with his batch progess and I wasnt very helpful :sweat_smile:
+
+wont be able to make it to daily scrum tomorrow because i will be at the doctor
+
+Luka Zatezalo — 01/09/2021
+
+today i didnt do much, was finish work for other courses, will pick it up again tomorrow
+
+Je-Mé — 01/09/2021
+
+So last night Will and I sorted out getting the correct images for labelling and getting the data 
+we'd need about batches, today I need to fix the sizing of the image so that it's square
+
+Luka Zatezalo — 01/09/2021
+
+merged with je-me and william, now i will want to test my work just to make sure it works 
+before i merge and then i will be starting with testing
+
+Ireton Liu — 01/09/2021
+
+Yesterday I finished the accept job after batch is completed functionality
+
+William Hill — 01/09/2021
+
+Today I worked with Andrew to implement the updating of labels. I also made it so existing 
+labels load properly, and that label changes persist on the front-end as well.
+
+William Hill — 01/09/2021
+
+And I have also finished the batch expiry times :grin:
+
+Luka Zatezalo — 03/09/2021
+
+today i will be working on testing
+
+Ireton Liu — 03/09/2021
+
+Found an issue regarding image upload WITH Luka yesterday and fixed that, will be working 
+on testing today
+
+Je-Mé — 03/09/2021
+
+Didn't do much yesterday aside from the merge meeting, and today I'm going to try again to 
+fix the squareness
+
+Je-Mé — 03/09/2021
+
+Very with there
+
+Ireton Liu — 03/09/2021
+
+Added a few more test cases for batch controller, tho the size of batch controller got much bigger than I thought, so would be great if people who worked on some functions in there wrote some tests for them as well, i've fixed the broken tests relating to the labelleditems
+
+Luka Zatezalo — 03/09/2021
+
+I had family things to attend to so didn't end up doing much
+
+Ireton Liu — 03/09/2021
+
+Also i forgot to branch out so i just pushed to develop(not like develop was passing 
+anyways)
+
+William Hill — Yesterday at 22:27
+
+This weekend I fixed the failing job tests, and added tests for the labelled items
+
+Je-Mé — Today at 14:51
+
+This weekend I fixed one of the failing tests and stuffed around with making the image square. I think I managed to find a fix for the squareness which I will push shortly. Today, I fixed the other test case on Label that was broken so now 2 of the 4 failing test cases pass. Will and I also resolved a weird edge case today. No real issues other than time to report on.
+
+@dev daily scrum
+
+Ireton Liu — Today at 14:55
+
+Finished a few more tests on backend, i believe the coverage on backend is now on 85%
+
+William Hill — Today at 14:55
+
+Legend
+
+I'm currently integrating Luka's deleteJobs stuff with develop
+
+Ireton Liu — Today at 14:57
+
+who is fixing the tests for front end?
+
+Je-Mé — Today at 14:57
+
+Me, James, Josh and whoever else feels like jumping in
+
+Ireton Liu — Today at 15:08
+
+false alarm it is still at 76 :(
+
+my bad
+
+Je-Mé — Today at 15:09
+
+Your legend status has been revoked :joy:
+
+Ireton Liu — Today at 15:11
+
+I was looking at the wrong branch :(
+
+James Alence — Today at 15:52
+
+im gonna update the diagrams if need be
+
+Ireton Liu — Today at 16:31
+
+added tests for finishjobdialog, that specific component is at 80+ coverage
+
+
