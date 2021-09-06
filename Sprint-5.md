@@ -49,41 +49,82 @@
 ## User Stories
 
 # 1. 
-
+As a logged out user, if I try and accept a job I should be redirected to the login page so that I can authenticate myself before accessing retracted content and functionality.
 
 
 **Acceptance Criteria**
+* Given I am a logged out user, when I try to accept a job, then I would like to be redirected to the login page
+* Given I am a logged in user, when I try to accept a job, then I am allowed to and am not redirected to the login page
 
 # 2.
-
+As a logged in user I would like to see the progress of the job I am doing while I am doing it, I would also like to see the progress of the jobs I have created
 
 
 **Acceptance Criteria**
-
-
+* Given I am a logged in user, when I am completing a job, then I would like to see the progress of that job
+* Given I am a logged in user, when I have created a job, then I would like to see the progress of that job
 
 # 3.
-
+As a user I would like to be able to push a button so that I can continue a job I have accepted or quit a job I no longer want to continue
 
 
 **Acceptance Criteria**
-
-
+* Given a continue button when it is pushed then the user should be able to continue labeling his accepted job.
+* Given a quit job button when it is pushed then the user should be removed from the job he has accepted.
 
 # 4.
-
+As a labeller I would like the labels I enter to save when I move to the next image so that I can label all of the images
 
 
 **Acceptance Criteria**
-
+* Given I am a labeller, when I select a label it shows in some way on the screen, then I can see it
+* Given I am a labeller, when I select the next button, then the labels are saved
+* Given I am a labeller, when I select the previous button, then the labels are saved
+* Given I am a labeller, when I encounter an image I already have saved labels for, then those labels appear selected already
 
 # 5.
-
+As a labeller, I want to accept only a portion of the job, so I can complete it in time.
 
 
 **Acceptance Criteria**
+* Given I am a labeller, when I accept a job, then I only get a smaller portion (batch) to complete
+* Given I am a labeller, when I select the finish button, then I can elect to accept another batch in the same job or just complete the batch and accept no new batches
+* Given I am a labeller, when I elect to just finish a job without accepting a new batch, that job is still available for me to accept on the home page
+
+# 6.
+As a job author, I want the accepted batch to have an expiry time so that a particular labelling batch does not become stagnant, which would result in the job not being able to be completed.
 
 
+**Acceptance Criteria**
+* Given I am the job author, when I accept a batch, then the expiry time should be a fixed period of time into the future
+* Given I am the job author, when when the expiry time is reached, then the user should automatically give up the job
+
+# 7.
+As a user I want to click a button to stop a job so that I will not be able to label that job anymore.
+As a user I want to my labels to be removed from my job when I leave the job.
+
+
+**Acceptance Criteria**
+* Given a quit job button, when it is pushed I would like the user to be removed from the job then he can not longer access that jobs information.
+* Given a quit button, when it is pushed I would like the user’s label to be removed from the database then, he can no longer label images from that job.
+
+# 8.
+As a labeller I would like to have an interface where I can assign labels to images so that it can be saved and I can receive my reward at a later date 
+
+
+**Acceptance Criteria**
+* given I am a labeller, when the submit button is clicked if I have labelled all the images, then all my labels are saved and I may elect to accept a new batch
+* given I am a labeller, when the next image button is clicked, then I see the next image I need to label
+* given I am a labeller, when the previous image button is clicked, then I see the previous image I have labelled
+* given I am a labeller, when the possible labels appear on the screen, then I may click them to label the images
+
+# 9.
+As a user, I would like to jobs to be divided into smaller more manageable pieces so that I can perform them in a reasonable amount of time
+
+
+**Acceptance Criteria**
+* given that I am a user, when I accept a job, then I am only assigned a small subset to complete
+* given that I am a user, when I accept a job, it appears under the correct part of my dashboard so that I may label it at a later date
 
 ***
 
