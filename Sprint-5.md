@@ -372,7 +372,7 @@ _Time:_ 10h00-10h30
 
 _Attendees:_ 
 
-Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo
+Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu
 
 **Agenda:** 
 
