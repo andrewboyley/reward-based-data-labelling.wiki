@@ -73,23 +73,23 @@ As a user I would like to be able to navigate the labelling functionality such t
 * Given a quit job button, when it is clicked then the user should leave the labelling screen.
 
 # 4.
-As a labeller I would like the labels I enter to save when I move to the next image so that I can label all of the images
+As a labeller I would like the labels I enter to save when I move to the next image so that I can label all of the images, on different devices or at different times.
 
 
 **Acceptance Criteria**
-* Given I am a labeller, when I select a label it shows in some way on the screen, then I can see it
+* Given I am a labeller, when I select a label for an image, then the selected label will be highlighted
 * Given I am a labeller, when I select the next button, then the labels are saved
 * Given I am a labeller, when I select the previous button, then the labels are saved
 * Given I am a labeller, when I encounter an image I already have saved labels for, then those labels appear selected already
 
 # 5.
-As a labeller, I want to accept only a portion of the job, so I can complete it in time.
+As a labeller, I want to accept only a portion of the job, so I can complete it more quickly and in reasonable time.
 
 
 **Acceptance Criteria**
 * Given I am a labeller, when I accept a job, then I only get a smaller portion (batch) to complete
-* Given I am a labeller, when I select the finish button, then I can elect to accept another batch in the same job or just complete the batch and accept no new batches
-* Given I am a labeller, when I elect to just finish a job without accepting a new batch, that job is still available for me to accept on the home page
+* Given I am a labeller, when I select the finish button, then I can elect to accept another batch in the same job, if one exists, or just complete the batch and accept no new batches
+* Given I am a labeller, when I elect to just finish a job without accepting a new batch, that job is still available for me to accept on the home page, should it still be available to me
 
 # 6.
 As a job author, I want the accepted batch to have an expiry time so that a particular labelling batch does not become stagnant, which would result in the job not being able to be completed.
@@ -97,34 +97,25 @@ As a job author, I want the accepted batch to have an expiry time so that a part
 
 **Acceptance Criteria**
 * Given I am the job author, when I accept a batch, then the expiry time should be a fixed period of time into the future
-* Given I am the job author, when when the expiry time is reached, then the user should automatically give up the job
+* Given I am the job labeller, when when the expiry time is reached, then I should automatically give up the job
 
 # 7.
-As a user I want to click a button to stop a job so that I will not be able to label that job anymore.
-As a user I want to my labels to be removed from my job when I leave the job.
+As a user I want to click a button to quit a job so that I will not be able to label that job anymore and my labels should be removed from that job.
 
 
 **Acceptance Criteria**
-* Given a quit job button, when it is pushed I would like the user to be removed from the job then he can not longer access that jobs information.
-* Given a quit button, when it is pushed I would like the user’s label to be removed from the database then, he can no longer label images from that job.
+* Given a quit job button, when it is clicked I would like to be removed from the job, then I can no longer access that batch's labelling functionality.
+* Given a quit job button, when it is clicked, then I would like my labels to be removed from that batch.
 
 # 8.
-As a labeller I would like to have an interface where I can assign labels to images so that it can be saved and I can receive my reward at a later date 
+As a labeller I would like to have an interface where so that I can assign labels to images and it can be saved
 
 
 **Acceptance Criteria**
-* given I am a labeller, when the submit button is clicked if I have labelled all the images, then all my labels are saved and I may elect to accept a new batch
+* given I am a labeller, when the submit button is clicked, then if I have labelled all the images, all my labels are saved and I may elect to accept a new batch
 * given I am a labeller, when the next image button is clicked, then I see the next image I need to label
-* given I am a labeller, when the previous image button is clicked, then I see the previous image I have labelled
-* given I am a labeller, when the possible labels appear on the screen, then I may click them to label the images
-
-# 9.
-As a user, I would like to jobs to be divided into smaller more manageable pieces so that I can perform them in a reasonable amount of time
-
-
-**Acceptance Criteria**
-* given that I am a user, when I accept a job, then I am only assigned a small subset to complete
-* given that I am a user, when I accept a job, it appears under the correct part of my dashboard so that I may label it at a later date
+* given I am a labeller, when the previous image button is clicked, then I see the previous image I have labelled (or still need to label)
+* given I am a labeller, when the possible labels appear on the screen, then I may select them to label the images
 
 ***
 
