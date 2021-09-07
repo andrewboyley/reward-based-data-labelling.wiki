@@ -372,7 +372,7 @@ _Time:_ 10h00-10h30
 
 _Attendees:_ 
 
-Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Joshua Wacks
+Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo
 
 **Agenda:** 
 
@@ -383,10 +383,22 @@ Alex Vogt, James Alence, Andrew Boyley, William Hill, Je-Mé Kruger-Baartjes, Ir
 **Summary**
 
 What went well
+* communication at the beginning of the sprint - daily scrums were meaningful
+* the way multiple people combined to get certain functions done
+* we chose the appropriate amount of work for the sprint - nothing was too rushed and it didn't feel slow either
+* everyone could still give and receive help
 
 What went badly
+* communication towards the end of the sprint - miscommunication caused issues and duplication of work
+* leaving testing to the end
+* We don't always tell each other where the stuff we have completed can be found (branch, name of files etc)
 
 How to do better in future
+* everyone needs to test their own code
+* consistent communication and appearance at meetings 
+* in future in the daily scrums, don't just say what you've done but also where you have done it so that others know where to find work that they need to use in their own work
+* using communication channels
+
 
 ***
 
