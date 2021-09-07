@@ -135,29 +135,29 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ### Development View
 
 #### Component Diagram
-![Component Diagram](https://drive.google.com/uc?export=view&id=1Z-yFfkjtfarO-3t_OAkb2vkCLQPTsDmB)
+![Component Diagram](https://drive.google.com/uc?export=view&id=1mfD7vMOIGVUBgH5XYiqoYLStmznqfmXe)
 
 ### Logical View
 
 #### Class Diagram
 
-![Class Diagram](https://drive.google.com/uc?export=view&id=1i-PyDYgeDuKcYopBTLxI7ROrBzpEvwI-)
+![Class Diagram](https://drive.google.com/uc?export=view&id=1HxPRt1oVdAxVJrCcOh93emJnSzUV-xDC)
 
 #### State Diagram
 
-![State Diagram](https://drive.google.com/uc?export=view&id=1Fv_KjHVcnvtTDLc2wr_wkZ4YCHUqGb5S)
+![State Diagram](https://drive.google.com/uc?export=view&id=1Xpz7b-pliy2qCBX2xVF2doDSSRUM1UPc)
 
 ### Physical View
 
 #### Deployment Diagram
 
-![Deployment Diagram](https://drive.google.com/uc?export=view&id=1_P0cv8O3BetG2Vb-pMU10cZC2QxA_sca)
+![Deployment Diagram](https://drive.google.com/uc?export=view&id=1n7xjEiPqrxGi1DHmJmm02Yn0hoevweZk)
 
 ### Process View
 
 #### Activity Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1gIkd02IwtCLU-1K6SpI89BZxAefkWgxJ)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1Rh4Tnu8J6NmXM4UvwYzT-P73x8U84Eyu)
 
 #### Sequence Diagram
 
@@ -165,7 +165,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 ### Use Case Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1u1FPCRX6P75e3X1mtZJAI5cJD7GvgejL)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1OIheknChm2DltJQDx323zLQn_LmnqoAa)
 
 ***
 
