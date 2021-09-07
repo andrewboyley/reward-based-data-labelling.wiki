@@ -65,12 +65,12 @@ As a logged in user I would like to see the progress of the job I am doing while
 * Given I am a logged in user, when I have created a job, then I would like to see the progress of that job
 
 # 3.
-As a user I would like to be able to push a button so that I can continue a job I have accepted or quit a job I no longer want to continue
+As a user I would like to be able to navigate the labelling functionality such that I can continue a job I have accepted or exit a job I want to continue later.
 
 
 **Acceptance Criteria**
-* Given a continue button when it is pushed then the user should be able to continue labeling his accepted job.
-* Given a quit job button when it is pushed then the user should be removed from the job he has accepted.
+* Given a continue button, when it is clicked then the user should be able to continue labelling his accepted job.
+* Given a quit job button, when it is clicked then the user should leave the labelling screen.
 
 # 4.
 As a labeller I would like the labels I enter to save when I move to the next image so that I can label all of the images
