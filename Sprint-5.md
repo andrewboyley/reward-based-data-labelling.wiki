@@ -387,6 +387,7 @@ What went well
 * the way multiple people combined to get certain functions done
 * we chose the appropriate amount of work for the sprint - nothing was too rushed and it didn't feel slow either
 * everyone could still give and receive help
+* people are starting to get a good idea on how the frontend and backend work together and are able to work on both
 
 What went badly
 * communication towards the end of the sprint - miscommunication caused issues and duplication of work
