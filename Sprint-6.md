@@ -49,25 +49,67 @@
 ## User Stories
 
 # 1. 
+As a labeller I would like to see the progress of the job I am doing while I am doing it so that I know how far I have left to go
+
+As an author I would like to see the progress of the jobs I have created so that I know how far from finished the labels are
+
+**Acceptance criteria:**
+* Given I am a logged in user, then I would like to see the progress of a job, when I am completing that job
+* Given I am a logged in user, then I would like to see the progress of that job, when I have created a job
 
 
 # 2.
+As a logged-in user I will be shown confirmation dialogue when I try to quit a job so that I do not accidentally quit a job that I don’t want to quit
+
+**Acceptance criteria:**
+* Given that I am a logged-in user, then I want to be shown a confirmation dialog when I try to quit a job that will prevent me from quitting a job by accident.
+* Given that the confirmation dialog pops up, then I want to be able to click cancel when I accidentally clicked on quit job
+* Given that the confirmation dialog pops up, then I want to be able to click on a confirmation that allows me to quit the job when I am sure I no longer want it
 
 
 # 3.
+As a logged in user I want to see how much time there is remaining on my accepted job so that I know when it will expire
+
+**Acceptance criteria:**
+* Given I am a labeller, then I will be able to view my time remaining for the jobs I have accepted when I go to the dashboard
+* Given the time remaining on the clock runs out, then I will no longer have that job under the currently doing column when I go to the dashboard
 
 
 # 4.
+As a user, I want my dashboard to be sectioned into tabs, so that I can see my activity specific information.
+
+**Acceptance Criteria:**
+* Given that I’m a logged in user, I want to see my dashboard separate the dashboard into tabs.
+* Given that I’m a logged in user, I want the tabs to contain relevant jobs that corresponds with the tab header 
 
 
 # 5.
+As a user I would like to see the total rewards I have accumulated so that I know how many rewards I have accumulated
 
+**Acceptance Criteria:**
+* Given that I am a labeller, when I navigate to the home screen I can see my total rewards
+* Given that I am a labeller, my rewards incremement when I complete a job
 
 # 6.
+As a job author, I want to be able to export a labelled job to a csv file so that I am able to easily parse the data into my machine learning model.
+
+**Acceptace Criteria:**
+* Given I am the job author, when the job is finished being labelled, then I want the labels to be summarised in a csv format
+* Given I am the job author, when the job’s labels have been formatted into a csv, then I want to be able to download that file
 
 
 # 7.
+As a user I would like to be shown the most popular label of each image once my job has been completed so that I can get an overview of the labels that have been picked for each image
 
+**Acceptance Criteria:**
+* Given I the author of a job, then the most popular label is shown when by an image in the “View Job” page of a completed job
+* Given I the author of a job, then the no label is shown by an image in the “View Job” page of a completed job
+
+# 8.
+As a logged in user, I want to see a leaderboard showing the labellers that have accumulated the most reward so that I can see where I place and also gain motivation from those ahead of me
+
+**Acceptance criteria:**
+* Given I am a logged in user, then I can see the leaderboard when I am on the dashboard 
 
 
 ***
