@@ -127,7 +127,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Class Diagram
 
-![Class Diagram](https://drive.google.com/uc?export=view&id=1HxPRt1oVdAxVJrCcOh93emJnSzUV-xDC)
+![Class Diagram](https://drive.google.com/uc?export=view&id=1DrO-UYd0U7_Q7ZN4NlVDj-NLaTKiwTGl)
 
 #### State Diagram
 
