@@ -147,7 +147,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Sequence Diagram
 
-![Sequence Diagram](https://drive.google.com/uc?export=view&id=1wa2xI0ievtCkr65PFi3HrALo6Cy2M259)
+![Sequence Diagram](https://drive.google.com/uc?export=view&id=1vrWaNM-r8Q6dkL5IwBOUpj1v3TWbaR2b)
 
 ### Use Case Diagram
 
