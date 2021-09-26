@@ -131,7 +131,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### State Diagram
 
-![State Diagram](https://drive.google.com/uc?export=view&id=1Xpz7b-pliy2qCBX2xVF2doDSSRUM1UPc)
+![State Diagram](https://drive.google.com/uc?export=view&id=1GvqMgj3j7fpbog417GCwzX21UjnmcfV-)
 
 ### Physical View
 
