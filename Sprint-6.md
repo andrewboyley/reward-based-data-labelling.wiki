@@ -353,13 +353,13 @@ Things we need to consider when doing this sprints assigned things
 
 ### Sprint Retrospective
 
-_Date:_ 7 September 2021
+_Date:_ 27 September 2021
 
-_Time:_ 10h00-10h30
+_Time:_ 11h00-11h30
 
 _Attendees:_ 
 
-Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu
+Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu, Andrew Boyley, Joshua Wacks, James Alence
 
 **Agenda:** 
 
@@ -370,13 +370,18 @@ Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu
 **Summary**
 
 What went well
-
+Everyone asked for help if they needed it
+* Right amount of work to finish without rushing too much
+* Better daily scrum habits
+* Good teamwork
+* Earlier soft-deadline 
+* Learned a lot during the sprint
 
 What went badly
-
+* Nothing :open_mouth: 
 
 How to do better in future
-
+* Keep a similar workload in future - we just need to get the 5 user stories done and dusted
 
 
 ***
@@ -725,4 +730,15 @@ Vogt, Alex — Yesterday at 17:02
 
 I fixed the calculation issue with the job progress
 
+Luka Zatezalo — Yesterday at 20:26
+
+over the weekend i fixed the jobTimer test
+
+James Alence — Today at 11:12
+
+finishing last few tests today
+
+Je-Mé — Today at 11:16
+
+Did documentation and diagrams over the weekend and need to do backend testing today
 
