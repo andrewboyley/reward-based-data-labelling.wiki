@@ -102,14 +102,15 @@ As a job author, I want to be able to export a labelled job to a csv file so tha
 As a user I would like to be shown the most popular label of each image once my job has been completed so that I can get an overview of the labels that have been picked for each image
 
 **Acceptance Criteria:**
-* Given I the author of a job, then the most popular label is shown when by an image in the “View Job” page of a completed job
-* Given I the author of a job, then the no label is shown by an image in the “View Job” page of a completed job
+* Given I am the author of a job, then the most popular label for an image is shown when viewing the "Results" page of a job
+* Given I am the author of a job, then an "unlabelled" label is displayed for an image when that image has no labels assigned
 
 # 8.
 As a logged in user, I want to see a leaderboard showing the labellers that have accumulated the most reward so that I can see where I place and also gain motivation from those ahead of me
 
 **Acceptance criteria:**
 * Given I am a logged in user, then I can see the leaderboard when I am on the dashboard 
+* Given I am a logged in user, then the leaderboard updates when my reward updates
 
 
 ***
