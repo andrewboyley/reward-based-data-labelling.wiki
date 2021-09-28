@@ -72,7 +72,7 @@ As a logged in user I want to see how much time there is remaining on my accepte
 
 **Acceptance criteria:**
 * Given I am a labeller, then I will be able to view my time remaining for the jobs I have accepted when I go to the dashboard
-* Given the time remaining on the clock runs out, then I will no longer have that job under the currently doing column when I go to the dashboard
+* Given I am a labeller, then I will be able to view my time remaining when I am currently labelling a particular job.
 
 
 # 4.
