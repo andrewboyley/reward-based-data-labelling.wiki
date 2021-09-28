@@ -84,7 +84,7 @@ As a user, I want my dashboard to be sectioned into tabs, so that I can see my a
 
 
 # 5.
-As a user I would like to see the total rewards I have accumulated so that I know how many rewards I have accumulated
+As a user I would like to see the total rewards I have accumulated so that I know how valuable my labelling contributions are.
 
 **Acceptance Criteria:**
 * Given that I am a labeller, when I navigate to the home screen I can see my total rewards
