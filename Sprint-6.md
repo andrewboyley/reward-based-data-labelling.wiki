@@ -230,7 +230,7 @@ The User Stories identified for completion:
 
 
 ### Backlog Refinement
-_Date:_ 17 August 2021
+_Date:_ 8 Sept 2021
 
 _Time:_ 18h00-19h00
 
