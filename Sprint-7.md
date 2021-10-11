@@ -319,7 +319,7 @@ Not priority (but would be nice)
 
 ### Sprint Retrospective
 
-_Date:_ 12 September 2021
+_Date:_ 12 October 2021
 
 _Time:_ 11h00-11h30
 
