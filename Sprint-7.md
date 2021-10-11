@@ -276,13 +276,13 @@ Bugs after re-prioritisation:
 
 ### Sprint Review
 
-_Date:_ 25 September 2021
+_Date:_ 11 October 2021
 
-_Time:_ 14h00-14h30
+_Time:_ 13h00-13h30
 
 _Attendees:_ 
 
-Alex Vogt, James Alence, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Jiahao Huo, Joshua Wacks
+Alex Vogt, James Alence, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka Zatezalo, Jiahao Huo, Joshua Wacks, Andrew Boyley
 
 **Agenda:** 
 
@@ -296,21 +296,16 @@ Alex Vogt, James Alence, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka 
 Discussed functionality implemented
 
 * Showing him the things he requested:
-  * Returning images to poster
-  * Timer letting person know how much time they have left to complete the batch
-  * Giving rewards to the person
-  * Reward accumulator on top of screen
+  * Finished Job Tab
+  * User rating
 * Anything he wants to change
   * None
 * Anything new he wants to add
-  * completed jobs tab
-  * reward per batch visible to user so that they can see how much reward they would get for completing a batch
+  * just touch ups
 * Anything he wants to remove
   * None
 Next sprint
-* Rating system
-* Cap on number of jobs you can complete - based on above rating system
-* Add completed tab
+* Just focus on touch ups and making the project as beautiful as possible
 
 Not priority (but would be nice)
 * progress bar updating bug
@@ -320,17 +315,11 @@ Not priority (but would be nice)
 * your rating affects the reward you get (possibly) or alternatively you get bonuses for rewarding well
 * must have completed a certain number of jobs before you get a rating and you stay unrated until that time
 
-Things we need to consider when doing this sprints assigned things
-* How often must the rating of the user update
-* weighted average rating vs star based rating (or possibly both at once)
-* suggestion: there is a threshold for a valid label that is a percentage of the total available labels 
-  (so, if there are ten labels, the top 3 are considered "valid", and valid labels add to you cred score)
-
 ***
 
 ### Sprint Retrospective
 
-_Date:_ 27 September 2021
+_Date:_ 12 September 2021
 
 _Time:_ 11h00-11h30
 
@@ -346,376 +335,337 @@ Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu, Andr
 
 **Summary**
 
+
 What went well
 Everyone asked for help if they needed it
-* Right amount of work to finish without rushing too much
+* not too much work assigned, everyone seemed to have a good understanding of what they were doing
 * Better daily scrum habits
 * Good teamwork
-* Earlier soft-deadline 
-* Learned a lot during the sprint
 
 What went badly
-* Nothing :open_mouth: 
+* leaving stuff until the last minute
 
 How to do better in future
-* Keep a similar workload in future - we just need to get the 5 user stories done and dusted
+* perhaps set smaller goals, make apparent in scrum meetings what you would like to get done by when even if you dont end up succeeding. it would put the whole thing into more perspective
+* lets just grind the next sprint early on and try and get it done before the AAA test, then we can put this project to bed
 
 
 ***
 
 ### Daily Scrum
 
-Je-Mé — 10/09/2021
+William Hill — 03/10/2021
 
-We have not been doing daily scrum because all we've been doing so far this sprint is having meetings and we were all present in the meetings so there was nothing to scrum about. Our first daily scrum will take place today
+This weekend, I finished the functions to determine if a job is fully completed and to count the number of completed jobs that a user has been involved in labelling. I also added in the relevant tests and the backend coverage is now 82%
 
-William Hill — 10/09/2021
+Joshua Wacks(2143116) — 03/10/2021
 
-Today, James and I are going to work together to determine what the labels for an image are
+For the average rating for the labels should I add it to the stuff that is downloaded with the csv?
 
-William Hill
+William Hill — 03/10/2021
 
-Today, James and I are going to work together to determine what the labels for an image are
+No, just add it to the Results page
 
-William Hill — 10/09/2021
+Je-Mé — 03/10/2021
 
-We have done this. And we also added the relevant tests in
+This weekend I didn't do anything project related, will get on it asap though
 
-Luka Zatezalo — 10/09/2021
+Joshua Wacks(2143116) — 04/10/2021
 
-dang
+@dev are we meeting this morning?
 
-[16:20]
+Je-Mé — 04/10/2021
 
-guys are on a mission
+Ugh we were meant to
 
-William Hill — 10/09/2021
+James Alence — 04/10/2021
 
-Just want to get it out of the way so I can focus on other stuff 
+We still can if need be
 
-James Alence — 10/09/2021
+Coming now
 
-worked with william to get image labels
+Vogt, Alex — 04/10/2021
 
-Luka Zatezalo — 10/09/2021
+I am out at the moment getting my second dose of the vaccine, cause I thought the meeting was supposed to be at 12
 
-i didnt do much today, will do more tomorrow
+Luka Zatezalo — 04/10/2021
 
-@William Hill
+today i didnt do much as i was busy with the OS project and test coming up
 
-We have done this. And we also added the relevant tests in
+Joshua Wacks(2143116) — 06/10/2021
 
-James Alence — 10/09/2021
+Is it possible to do the meeting at 10:15 today?
 
-We didnt do the tests, i cant take credit for that 
+Je-Mé — 06/10/2021
 
-[20:10]
+Apologies for being late for that meeting guys. Got stuck in something. I caught up with the people who were still in the meeting towards the end. This 
+morning I started looking at the work I need to do for the sprint. Please daily scrum  @dev
 
-that was all you
+For documentation's reference a lot of our scrums have taken place online and we then did not document them in the chats at the time, but they did take place
 
-Luka Zatezalo — 10/09/2021
+James Alence — 06/10/2021
+
+havent started my part yet, will do them today so that josh and alex can get started
+
+Ireton Liu — 06/10/2021
+
+Haven't started my part. 
+
+
+William Hill — 06/10/2021
+
+I’m still done 🤪 and I also mentioned that we need to fix some of the bugs from last sprint
+
+Je-Mé — 06/10/2021
+
+It would be awkward if you became undone 😂
+
+Luka Zatezalo — 06/10/2021
+
+i havent started my part yet
+
+
+Ireton Liu — 06/10/2021
+
+it seems that multer automatically renames the original file name to "blob" if the length of the filename exceeds a certain length, its also very 
+inconsistent tho, so not sure how i would preserve the original file name in that case
+
+Je-Mé — 06/10/2021
+
+That's not idea
+
+Je-Mé — 06/10/2021
+
+How do we show the user the files they uploaded with the original file names
+
+Ireton Liu — 06/10/2021
+
+It's all good in the front end, but when the file passes through multer to be stored on the backend, it gets automatically renamed
+
+James Alence — 06/10/2021
+
+I worked on updating the user ratings for most of the day after william helped me but theres a few aspects about how to do backend stuff that I'm 
+struggling with. will probably need a bit of help
+
+William Hill — 06/10/2021
+
+Can we just add the file name as a body parameter when we make the request? So maybe we manually rename them all on the front end to short names like 
+a.jpg etc. and then we also store the mapping from the short name to the actual name, and transmit that mapping as part of the request?
+
+That might be a bit complicated though
+
+James Alence — 07/10/2021
+
+woked more on my part today, gonna meet with william to sort out the parts I dont know
+
+Ireton Liu — 07/10/2021
+
+haven't figured out away to reliably do this, will keep trying, my concern is that what if the order of the files aren't the same when they arrive at the 
+backend, then there is no reliable way to assign the file names to the corresponding file
+
+Luka Zatezalo — 07/10/2021
+
+I worked a little on my sprint today
+
+Je-Mé — 07/10/2021
+
+Ah thank you for remembering Luka
+
+I did no work on my task today - been wild. Hopefully I'll get onto it tomorrow/the weekend 🙃
+
+Luka Zatezalo — 07/10/2021
+
+Honestly haven't really been able to do much tho because I've been focused on the OS test and project but hopefully everything will be done by monday
+
+James Alence — 08/10/2021
+
+I worked more on my part today, i think im really close to getting it done
+
+William Hill — 08/10/2021
+
+Have you pushed your latest code? I’ll have a look tomorrow and just touch base with you
+
+James Alence — 08/10/2021
+
+oh i havent, sorry for late reply
+
+i will now
+
+James Alence — 08/10/2021
+
+pushed
+
+Luka Zatezalo — 09/10/2021
+
+I failed to implement the endpoint for my job but i think it is because my brain is a little fried rn, will try again tomorrow with fresh eyes and 
+hopefully make some poggress 
+
+Ireton Liu — 09/10/2021
+
+found the issue, finished my tasks
+
+James Alence — Yesterday at 11:49
+
+gonna try finish my task today
+
+Luka Zatezalo — Today at 02:07
+
+Have a weird error I can't fix
+
+Je-Mé — Today at 02:08
+
+I'm still busy with mine, I'm sure there isn't much about it that's complicated just had a lot on my plate. Hopefully I get it sorted before we merge 
+later todat
+
+Luka Zatezalo — Today at 02:09
+
+What time is the merge tomorrow?
+
+Je-Mé — Today at 02:09
+
+9 or 10
+
+Luka Zatezalo — Today at 02:09
+
+Rip
+
+Je-Mé — Today at 02:09
+
+Can't quite remember
+
+Luka Zatezalo — Today at 02:10
+
+Me and ireton are going for the vaccine tomorrow at 10
+
+Je-Mé — Today at 02:10
+
+Oof
+
+Please tell me you'll be at the meeting with the client? 😂
+
+Luka Zatezalo — Today at 02:10
+
+I should be
+
+Will probably be home by 11ish
+
+When we went for first dose the wait time was very short so it should be fine
+
+Je-Mé — Today at 02:11
+
+Yeah, times aren't so long anymore because of vaccine hesitancy
+
+So client meeting seems alright then, I will ask to scoot it by half an hour for Josh though
+
+And then what about the merge?
+
+Luka Zatezalo — Today at 02:13
+
+I pushed my changes to a branch called completed I'm pretty sure it should be working so the fix is probably very simple
+
+Je-Mé — Today at 02:14
+
+Okay cool
+
+Je-Mé — Today at 02:38
+
+I think I'll need some help with my part too if anyone's available later today 
+
+Joshua Wacks(2143116) — Today at 10:03
+
+Ahh I just got load shedding, I've got it from 10-12:30
+
+Je-Mé — Today at 10:03
+
+Ah damn
+
+I asked the guy about moving the meeting
+
+Joshua Wacks(2143116) — Today at 10:04
+
+Thank you, let's see what he says
+
+Je-Mé — Today at 10:57
+
+@dev jiahuo says 1 is okay, moved meeting to then
+
+Joshua Wacks(2143116) — Today at 10:58
+
+Perfect, thank you
+
+Andrew Boyley — Today at 13:13
+
+Boom, dark theme
+
+Luka Zatezalo — Today at 13:14
+
+the meeting is now
+
+Andrew Boyley — Today at 13:15
+
+Oh shit
+
+Luka Zatezalo — Today at 13:15
 
 xD
 
-Je-Mé — 10/09/2021
+Je-Mé — Today at 13:15
 
-I too didn't do very much today was catching up with some other stuff and putting out fires
+Sprint Review 7
 
-Ireton Liu — 10/09/2021
+Monday, 11 October · 1:00 – 2:00pm
 
-I didn't do much today either
+Google Meet joining info
 
-13 September 2021
+Video call link: https://meet.google.com/qmu-mxdv-tih
 
-Joshua Wacks(2143116) — 13/09/2021
+Or dial: ‪(US) +1 570-783-1278‬ PIN: ‪994 281 270‬#
 
-Today I am going to get the quit a job dialog up and figure out why I am unable to accept a job
+Meet
 
-Andrew Boyley — 13/09/2021
+Real-time meetings by Google. Using your browser, share your video, desktop, and presentations with teammates and customers.
 
-Today I plan to create a component for the leaderboard on the frontend
+Image
 
-William Hill — 13/09/2021
+James Alence — Today at 13:49
 
-I didn't do much over the weekend. All I have left to do is print the data to a csv file, which I'm probably only going to get round to this weekend-ish
+gonna start my testing as soon as load shedding is oer
 
-Ireton Liu — 13/09/2021
+over*
 
-Haven't done much over the weekend, will start with my story sometimes this week
+William Hill — Today at 13:50
 
-Je-Mé — 13/09/2021
+Guys, theres still quite a few issues with functionality - please will you double check that all your stuff is working as it should
 
-Didn't really do much work on the weekend for the project but today/tomorrow I am planning to start working on the home page to include my total in the page as a visual component
+Je-Mé — Today at 13:51
 
-Luka Zatezalo — 13/09/2021
+Will do
 
-sorry i missed the meeting i got sent to do some errands that ended up taking way to long
+Joshua Wacks(2143116) — Today at 13:52
 
-[12:46]
+You mentioned there will be a normalized rating, is that is what is returned by userRating()?
 
-over the weekend i didnt do much SD, i was busy with other courses, i plan on starting my section of the SD sprint today (edited)
+Ireton Liu — Today at 13:55
 
-@Luka Zatezalo
+hey guys, sorry about the csv functions not working, i'm an idiot and i didn't push
 
-sorry i missed the meeting i got sent to do some errands that ended up taking way to long
+William Hill — Today at 19:49
 
-Je-Mé — 13/09/2021
+Yes
 
-All good it happens
+Je-Mé — Today at 22:34
 
-James Alence — 13/09/2021
+My new functionality works but something broke and now the old functionality I had doesn't work anymore. I'm going to wake up early and give it another 
+crack tomorrow but I need help with it I don't know why it's break. So if anyone has a moment for that I'd appreciate that @dev
 
-gonna get started on the job results page today
+William Hill — Today at 22:36
 
-14 September 2021
+Do you want to look at it now or in the morning?
 
-Je-Mé — 14/09/2021
+Je-Mé — Today at 22:37
 
-Yesterday I helped Josh with some setup and today I played around with the components I'd be using to display the reward stuff, not done with that yet though, so I'll probably continue with it tomorrow as well
+We can try now if you're up for that
 
-James Alence — 14/09/2021
+William Hill — Today at 22:38
 
-been trying to make the results page, a few things i need to ask about but then should be smooth sailing from there
-
-William Hill — 14/09/2021
-
-We can chat about it during the meeting tomorrow
-
-Ireton Liu — 14/09/2021
-
-Still haven't done anything yet
-
-Je-Mé — 14/09/2021
-
-@dev daily scrum
-
-Luka Zatezalo — 14/09/2021
-
-was trying to get the timer done but run into a little bit of a wall (edited)
-
-[22:37]
-
-would like a little help from william tomorrow if he is free 
-
-
-Vogt, Alex — 14/09/2021
-
-I haven't done much but tomorrow I'm going to continumne with getting the progress stuff to work
-
-15 September 2021
-
-Je-Mé — 15/09/2021
-
-@dev daily scrum
-
-William Hill — 15/09/2021
-
-Didn't do anything today except figure out how I'm going to implement the csv stuff
-
-Je-Mé — 15/09/2021
-
-Didn't do anything project related today, hoping to get going on it tomorrow
-
-James Alence — 15/09/2021
-
-today i continued with the jobresults page, almost done 
-
-Ireton Liu — 15/09/2021
-
-still haven't done anything 
-
-Luka Zatezalo — 15/09/2021
-
-am very small brain so im stuck  , didnt make much progress (edited)
-
-16 September 2021
-
-Luka Zatezalo — 16/09/2021
-
-@William Hill helped me with getting the timer done, i just need to add a little flair , @William Hill  also implemented a backend timer for me to use. (edited)
-
-William Hill — 16/09/2021
-
-willilam lol
-
-[22:20]
-
-It was just an endpoint to get the expiry time for a user for a batch
-
-William Hill
-
-willilam lol
-
-William Hill — 16/09/2021
-
-And he edited it 
-
-17 September 2021
-
-@William Hill
-
-And he edited it 
-
-Luka Zatezalo — 17/09/2021
-
-Je-Mé — 17/09/2021
-I made some progress on my job, got the username stuff to work and also was working out the logic for the reward total
-
-[21:58]
-
-@dev daily scrum
-
-Luka Zatezalo — 17/09/2021
-
-didnt do much today ended up spending my entire day studying for PC, will continue tomorrow
-
-Vogt, Alex — 17/09/2021
-
-Yesterday I I had to correct some calculations for some special cases and today I didn't get anything done, but I'm going to continue tomorrow
-
-19 September 2021
-
-James Alence — 19/09/2021
-
-im having a bit of trouble with my fontend stuff, gonna be working on it tho
-
-Luka Zatezalo — 19/09/2021
-
-wish i could help but im dumb
-
-@James Alence
-
-im having a bit of trouble with my frontend stuff, gonna be working on it tho
-
-Je-Mé — 19/09/2021
-
-Let me know if you wanna hop in a call
-
-@Je-Mé
-
-Let me know if you wanna hop in a call
-
-James Alence — 19/09/2021
-
-would be okay if i message you tomorrow? I'm gonna try it a bit more on my own but my brain is smooth
-
-@James Alence
-
-would be okay if i message you tomorrow? I'm gonna try it a bit more on my own but my brain is smooth
-
-Je-Mé — 19/09/2021
-
-No problem
-
-Je-Mé — 19/09/2021
-
-I finally managed to get my stuff working properly thanks to some help from Ireton earlier today. All I have left to do now is test it and polish on the front end. I'm not completely happy with how it looks yet.
-
-William Hill — 19/09/2021
-
-This weekend, I got the backend working for creating a csv file, and added in the relevant tests. All I now have to do now is add the corresponding interface
-
-20 September 2021
-
-Joshua Wacks(2143116) — 20/09/2021
-
-I will be catching up on a few of my courses today
-
-Je-Mé
-
-I finally managed to get my stuff working properly thanks to some help from Ireton earlier today. All I have left to do now is test it and polish on the front end. I'm not completely happy with how it looks yet.
-
-Je-Mé — 20/09/2021
-
-Since this, I started looking at the tests, and from what I changed, two were failing. I resolved the one completely but the other one isn't a real resolution because I just commented out the expectations until I figure out how to do it correctly. I need to speak to @Ireton Liu about those tests when he has a moment because they pertain the the page we are working on together.
-
-Vogt, Alex — 20/09/2021
-
-Today I managed to finish the labeling progress, I'm just going to write the test up for it for the rest of the day
-
-Luka Zatezalo — 20/09/2021
-
-today i am continuing with the timer
-
-Je-Mé — 20/09/2021
-
-Remember guys we want to merge tomorrow
-
-Ireton Liu — 20/09/2021
-
-I finalized the tabs and the homepage tests
-
-William Hill — 20/09/2021
-
-Today I implemented the interface for exporting a job. I still need to add tests though
-[17:01]
-
-I also made a decent error dialog
-
-@William Hill
-
-I also made a decent error dialog
-
-Je-Mé — 20/09/2021
-
-Legend
-
-William Hill — 20/09/2021
-
-We can change everything to use it when we do the merge
-
-22 September 2021
-
-Je-Mé — 22/09/2021
-
-@dev are we having a scrum meeting today?
-
-Je-Mé
-
-@dev are we having a scrum meeting today?
-
-Je-Mé — 22/09/2021
-We don't need to but like was just wondering
-
-Je-Mé — 22/09/2021
-
-Yesterday Will helped me fix the error handling on the endpoint I had made and also helped me sort out the data persisting on refresh of the page.
-
-@Je-Mé
-
-@dev are we having a scrum meeting today?
-
-James Alence — 22/09/2021
-
-i completely forgot 
-
-@James Alence
-
-i completely forgot 
-
-Je-Mé — 22/09/2021
-
-All good we probably didn't have an aweful lot to scrum about since everything is basically done
-
-James Alence — 22/09/2021
-
-quickly pushed the fix for the results button
-
-24 September 2021
-
-Vogt, Alex — Yesterday at 17:02
-
-I fixed the calculation issue with the job progress
-
-Luka Zatezalo — Yesterday at 20:26
-
-over the weekend i fixed the jobTimer test
-
-James Alence — Today at 11:12
-
-finishing last few tests today
-
-Je-Mé — Today at 11:16
-
-Did documentation and diagrams over the weekend and need to do backend testing today
-
+Yeah
