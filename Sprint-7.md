@@ -147,7 +147,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ## Minutes
 ### Sprint Planning
 ### Meeting With Client
-_Date:_ 6 September 2021
+_Date:_ 24 September 2021
 
 _Time:_ 12h30-13h00
 
@@ -163,22 +163,20 @@ Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Alex
 #### **Summary**
 
 This sprint he's looking to see:
-* Returning images to poster
-* Letting the user know that the batch is about to expire
-* Giving rewards to the person
-* Reward accumulator on top of screen
+* Rating system
+* Cap on num jobs - based on above
+* Add completed tab
 
 In the future he's be interested to see:
-* Basic quality assurance
-* Have a certain amount of labellers per image for it to be “valid” then
-* Choose label with highest amount of choices
-* Average the amounts
+* Have labelled a certain number of jobs before you get a rating
+* Possibly in the future it affects their reward
+* If you keep labelling badly then we ban you 
 
 
 ### Meeting Without Client
-_Date:_ 9 September 2021
+_Date:_ 1 October 2021
 
-_Time:_ 10h00-11h00
+_Time:_ 20h00-21h00
 
 _Attendees:_
 
@@ -193,26 +191,18 @@ James Alence, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, J
 #### **Summary**
 
 The User Stories identified for completion:
-* Labeller should see progress completed of batch
-  * Labeller should see progress completed of batch
-  * Author should see total progress complete
-* Quit job/batch confirmation dialogue
-* Inform the user of how much time they have remaining
-* Tabs instead of a split screen
-  * Create tabs on the dashboard
-  * Separate the jobs into different tabs
-* Add username + total reward section
-  * Make a query to add the completed job to the total reward amount
-  * Keep track of a user's rewards
-  * Add a visual element to display the total rewards
-* Export labelled jobs to csv
-  * Create the csv file
-  * Download button on front-end
-* Author able to see label assigned to each image - viewjob screen
-  * Select image label mode as the actual label
-* Leaderboard system based on total rewards accumulated
-  * Derive the total reward on a request-based basis
-  * Retrieve an ordered list of users with their rewards
+* Rating system - backend
+  * Write a function to determine the total number of "completed" jobs I have labelled
+  * Write a function to determine a user's rating - do the normalisation in here
+  * Add a check for when the job is completed fully
+  * Write a function to compute the rating to add to a user - should be done after all batches are done
+* On the Results page, indicate average rating of user that labelled each image
+  * Add a "block" under the assigned label, with the average user rating
+  * Return the average rating with the most popular labels
+* Also store original file names for images
+  * Update the export to csv function
+  * 
+
 
 ***
 
