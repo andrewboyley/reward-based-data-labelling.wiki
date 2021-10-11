@@ -201,16 +201,26 @@ The User Stories identified for completion:
   * Return the average rating with the most popular labels
 * Also store original file names for images
   * Update the export to csv function
-  * 
-
+  * Don't overwrite the original filename
+  * Modify the model to hold this value
+* Show user rating on dashboard
+  * Ensure the user rating gets returned correctly from endpoint
+  * Add the rating to the info section
+* Display reward for the user on the View Job page
+  * Divide the job reward by the number of batches, and then divide it by the number of required labellers
+  * Reflect it on the frontend
+* Add a completed tab
+  * Add an endpoint to determine all the batches that I have "done"
+  * Add another DashboardList
+* ADD A DARK MODE
 
 ***
 
 
 ### Backlog Refinement
-_Date:_ 8 Sept 2021
+_Date:_ 1 Oct 2021
 
-_Time:_ 18h00-19h00
+_Time:_ 21h00-21h30
 
 _Attendees:_
 
@@ -223,35 +233,24 @@ Agenda
 
 ***Summary***
 No need to edit/modify epics - they still contain all the high-level functionality
-Item re-added to backlog form Sprint 5:
-* Labeller should see progress completed of batch
+Item re-added to backlog form Sprint 7:
+* None
 New items added to the backlog:
-* Different strategies for choosing final label
-* Quit job/batch confirmation dialogue
-* Inform the user of how much time they have remaining
-* Add username + total reward section
-* Export labelled jobs to csv
-* Author able to see label assigned to each image - viewjob screen
-* Leaderboard system based on total rewards accumulated
-* Labelled images clickable - see labelling distribution
+* Rating system - backend
+* On the Results page, indicate average rating of user that labelled each image
+* Also store original file names for images
+* Show user rating on dashboard
+* Display reward for the user on the View Job page
+* Add a completed tab
 Order of the backlog (stories) after re-prioritisation (and breaking down into PBIs):
-* Labeller should see progress completed of batch
-* Quit job/batch confirmation dialogue
-* Inform the user of how much time they have remaining
-* Tabs instead of a split screen
-* Add username + total reward section
-* Export labelled jobs to csv
-* Author able to see label assigned to each image - viewjob screen
-* Leaderboard system based on total rewards accumulated
 * Labelled images clickable - see labelling distribution
 * Different strategies for choosing final label
 * Implement Mongo Change Streams
 * Include control data in uploaded data
 * Possibly have a swipe system to move from job to job on mobile
-* ADD A DARK MODE
 * Ability to update profile
 * Ability to signup/login with google/github account
-* Ability to signup/login with google/github account
+* Reset Forgotten Password
 * Link sessions across tabs/pages
 * When labelling, have real-time updates to DB
 * Add support for offline functionality
@@ -262,7 +261,6 @@ Order of the backlog (stories) after re-prioritisation (and breaking down into P
 * Include job/batch difficulty rating - ML/heuristic
 * Use tokens to buy already-labelled datasets
 * Create user rating/job feedback
-* View past jobs
 * Add race condition to accepting jobs
 * Notify user that have received reward
 
