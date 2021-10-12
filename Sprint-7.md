@@ -80,7 +80,7 @@ As a user I would like to see my credibility rating on the homepage so that I am
 
 
 # 5.
-As a user I would like to see the reward I could potentially get for completing a job on the “View Job“ before I accept the job.
+As a user I would like to see the reward I could potentially get for completing a job on the “View Job“ so that I know how much reward I could get before I accept the job
 
 **Acceptance Testing:**
 * Given that I am a user, then I would like to see the reward I could get for the a job, when I am  on view job
