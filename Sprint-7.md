@@ -118,8 +118,8 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ### Logical View
 
 #### Class Diagram
-https://drive.google.com/file/d//view?usp=sharing
-![Class Diagram](https://drive.google.com/uc?export=view&id=1DrO-UYd0U7_Q7ZN4NlVDj-NLaTKiwTGl)
+
+![Class Diagram](https://drive.google.com/uc?export=view&id=12gqg_Fv3CxUhARbQOOSQI-Lnu7VfuRuq)
 
 #### State Diagram
 
@@ -129,7 +129,7 @@ https://drive.google.com/file/d//view?usp=sharing
 
 #### Deployment Diagram
 
-![Deployment Diagram](https://drive.google.com/uc?export=view&id=1RUiRD_dC7dyWAo9C0CVYoJrRd7YsgyIS)
+![Deployment Diagram](https://drive.google.com/uc?export=view&id=1_rCCTQTGCRs3vuJaorO-5YAB-QmtnSWw)
 
 ### Process View
 
@@ -139,7 +139,7 @@ https://drive.google.com/file/d//view?usp=sharing
 
 #### Sequence Diagram
 
-![Sequence Diagram](https://drive.google.com/uc?export=view&id=1vrWaNM-r8Q6dkL5IwBOUpj1v3TWbaR2b)
+![Sequence Diagram](https://drive.google.com/uc?export=view&id=1nrhKnM48gWlJz7UBZjxmIr9VnK86cUd3)
 
 ### Use Case Diagram
 
