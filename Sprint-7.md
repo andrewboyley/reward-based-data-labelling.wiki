@@ -59,7 +59,8 @@ As a labeller, I would like to have a credibility rating, so that I can see the 
 As an author, I would like to see the average rating of a user labelling my images, so that I can understand with what level of confidence I can trust the labels.
 
 **Acceptance tests:**
-* Given that I am on the “Mine“ page, then I can see the average rating of a user labelling my images when I navigate to a particular job
+* Given that I am on the “Results“ page, then I can see the average rating of a user labelling my images when I have navigated to a particular job
+* Given that I am on the "Results" page, then the average rating is rounded off to two decimal places when I have navigated to a particular job
 
 
 # 3.
