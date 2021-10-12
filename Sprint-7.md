@@ -76,6 +76,7 @@ As a user I would like to see my credibility rating on the homepage so that I am
 
 **Acceptance Criteria:**
 * Given that I am a logged in user, then I would like to see my credibility rating when I am on the home page
+* Given that I am a logged in user, then the credibility rating display should update when I complete a job and my rating is updated
 
 
 # 5.
