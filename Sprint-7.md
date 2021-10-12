@@ -118,12 +118,12 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ### Logical View
 
 #### Class Diagram
-
+https://drive.google.com/file/d//view?usp=sharing
 ![Class Diagram](https://drive.google.com/uc?export=view&id=1DrO-UYd0U7_Q7ZN4NlVDj-NLaTKiwTGl)
 
 #### State Diagram
 
-![State Diagram](https://drive.google.com/uc?export=view&id=1GvqMgj3j7fpbog417GCwzX21UjnmcfV-)
+![State Diagram](https://drive.google.com/uc?export=view&id=17-JjzYl6zXot5tHO3ZXNXDahoKXQoXmR)
 
 ### Physical View
 
@@ -143,7 +143,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 ### Use Case Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1OIheknChm2DltJQDx323zLQn_LmnqoAa)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1N1YLdldjttC32XqAR0Ae81y-1B9M-4lk)
 
 ***
 
