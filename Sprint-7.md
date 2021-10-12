@@ -92,7 +92,7 @@ As a user, I would like to be able to navigate to an area where all the jobs I h
 
 **Acceptance Criteria:**
 * Given I am a user, then I can navigate to an area where completed jobs are aggregated when I click on such a tab
-* Given I am a user, when I finish a job it appears under the finished jobs tab
+* Given I am a user, when I finish a job it appears under the Completed tab
 
 
 # 7.
@@ -100,7 +100,7 @@ As a user, I would like to switch the theme of the UI so that my browsing experi
 
 **Acceptance Criteria**
 * Given that I am a user, then I can switch my theme when I select the colour theme switching button
-* Given that I am a user, then I can choose to switch to light mode or dark mode when I click on the theme switching button
+* Given that I am a user, then the browser will remember my theme choice when I open the website again
 
 
 ***
