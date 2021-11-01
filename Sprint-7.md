@@ -167,8 +167,8 @@ Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Alex
 
 This sprint he's looking to see:
 * Rating system
-* Cap on num jobs - based on above
-* Add completed tab
+* making the logo more dark mode 
+* moving the user greeting to a better place
 
 In the future he's be interested to see:
 * Have labelled a certain number of jobs before you get a rating
