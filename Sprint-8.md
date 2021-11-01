@@ -92,7 +92,7 @@ Acceptance criteria:
 As a user, when I switch to mobile view I would like the formatting to be convenient so that navigation is easier on mobile.
 
 Acceptance criteria: 
-* Given that I am in desktop view, when I change to mobile view then the following are changed:
+* Given that I am in desktop view, then the following are changed, when I change to mobile view:
   * Cards are resized
   * Progress bars are resized
   * Login and register buttons are added to burger menu
@@ -145,9 +145,9 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 ## Minutes
 ### Sprint Planning
 ### Meeting With Client
-_Date:_ 24 September 2021
+_Date:_ 12 October 2021
 
-_Time:_ 12h30-13h00
+_Time:_ 11h30-12h00
 
 _Attendees:_
 
@@ -159,13 +159,20 @@ Jiahao Huo, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Alex
 * Adding possible features for later to the project backlog
 
 #### **Summary**
+This sprint he's looking to see:
+* polish stuff like:
+  * making sure the dashboard tabs display properly on mobile
+  * Cap on num jobs - based on above
+  * Add completed tab
 
+In the future he's be interested to see:
+* The app is basically done, anything new we do now would be user requested
 
 
 ### Meeting Without Client
-_Date:_ 1 October 2021
+_Date:_ 18 October 2021
 
-_Time:_ 20h00-21h00
+_Time:_ 18h00-20h00
 
 _Attendees:_
 
@@ -180,6 +187,19 @@ James Alence, Ireton Liu, William Hill, Luka Zatezalo, Je-Mé Kruger-Baartjes, J
 #### **Summary**
 
 The User Stories identified for completion:
+* Add user's name on the navigation bar
+  * Move the dark/light button into the navigation bar on mobile
+  * Move the hello user message to the top of the navigation bar rather than in the leaderboard on the side
+* Make logo dark mode compatible
+  * make the logo dark mode compatible
+* Add form consistency
+* Warning message when .csv is exported before job is done
+* Current user's name highlight on the leaderboard
+  * Highlight the user that is logged in on the leaderboard
+Improved mobile responsiveness
+* Resize cards
+* Resize progress bars
+* Login and Register buttons added to burger menu
 
 
 ***
@@ -222,8 +242,19 @@ Alex Vogt, James Alence, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka 
 * Anything new he wants to add
 * Anything he wants to remove
 
+
 **Summary**
 
+* Showing him the things he requested
+  * better mobile responsiveness
+  * moving the user greeting to a better place - likes the placement
+  * progress bar delay
+* Anything he wants to change
+  * none
+* Anything new he wants to add
+  * (non-critical) password recovery
+* Anything he wants to remove
+  * None
 
 
 ***
@@ -245,8 +276,18 @@ Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu, Andr
 * how to improve what went badly in the future
 
 **Summary**
+What went well
+* even though we were all busy we still managed to get our various tasks done
+* there has always been an ability to ask for help if needed
+* over time we started getting a better idea of how much work we can realistically do in a sprint
+* the workload was pretty decent. This was helped by the fact that we designed the systems well and in a modular manner from the beginning
 
+What went badly
+* we dropped the ball a bit on communication
+* keeping track of deadline
 
+What we should improve in future
+* none, I think we did well all things considered
 
 
 ***
