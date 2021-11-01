@@ -130,7 +130,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Activity Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1EDK2w4mtSUDZP3RgLxJi_zRDiPQkEEEz)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=19uYjGLRLrtw-NjL3Y0f7EDWOJKsZgGHw)
 
 #### Sequence Diagram
 
@@ -138,7 +138,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 ### Use Case Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1N1YLdldjttC32XqAR0Ae81y-1B9M-4lk)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1EDK2w4mtSUDZP3RgLxJi_zRDiPQkEEEz)
 
 ***
 
