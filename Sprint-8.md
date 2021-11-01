@@ -130,7 +130,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Activity Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=19uYjGLRLrtw-NjL3Y0f7EDWOJKsZgGHw)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1EDK2w4mtSUDZP3RgLxJi_zRDiPQkEEEz)
 
 #### Sequence Diagram
 
