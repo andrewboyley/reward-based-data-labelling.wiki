@@ -206,9 +206,9 @@ Improved mobile responsiveness
 
 
 ### Backlog Refinement
-_Date:_ 1 Oct 2021
+_Date:_ 18 Oct 2021
 
-_Time:_ 21h00-21h30
+_Time:_ 20h00-21h00
 
 _Attendees:_
 
@@ -220,14 +220,57 @@ Agenda
 * Reorganising the product backlog by importance
 
 ***Summary***
+No need to edit/modify epics - they still contain all the high-level functionality
+Item re-added to backlog form Sprint 7:
+* None
+New items added to the backlog:
+* Add user's name on the navigation bar
+* Make logo dark mode compatible
+* Add form consistency
+* Warning message when .csv is exported before job is done
+* Current user's name highlight on the leaderboard
+* Improved mobile responsiveness
+* no network connection page
+Order of the backlog (stories) after re-prioritisation (and breaking down into PBIs):
+* Add user's name on the navigation bar
+* Make logo dark mode compatible
+* Add form consistency
+* Warning message when .csv is exported before job is done
+* Current user's name highlight on the leaderboard
+* Improved mobile responsiveness
+* no network connection page
+* Labelled images clickable - see labelling distribution
+* Different strategies for choosing final label
+* Implement Mongo Change Streams
+* Include control data in uploaded data
+* Possibly have a swipe system to move from job to job on mobile
+* Ability to update profile
+* Ability to signup/login with google/github account
+* Reset Forgotten Password
+* Link sessions across tabs/pages
+* When labelling, have real-time updates to DB
+* Add support for offline functionality
+* Stay logged in
+* Be able to search for jobs
+* Add job expiration dates
+* Add filter section to home dashboard
+* Include job/batch difficulty rating - ML/heuristic
+* Use tokens to buy already-labelled datasets
+* Create user rating/job feedback
+* Add race condition to accepting jobs
+* Notify user that have received reward
 
+Tasks after re-prioritisation:
+* None
 
+Bugs after re-prioritisation:
+* Change password rules to use RE
 
 ***
 
 ### Sprint Review
 
-_Date:_ 11 October 2021
+_Date:_ 31 October 2021
 
 _Time:_ 13h00-13h30
 
@@ -261,7 +304,7 @@ Alex Vogt, James Alence, William Hill, Je-Mé Kruger-Baartjes, Ireton Liu, Luka 
 
 ### Sprint Retrospective
 
-_Date:_ 12 October 2021
+_Date:_ 1 November 2021
 
 _Time:_ 11h00-11h30
 
