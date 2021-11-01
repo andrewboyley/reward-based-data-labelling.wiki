@@ -271,7 +271,7 @@ Tasks after re-prioritisation:
 * None
 
 Bugs after re-prioritisation:
-* Change password rules to use RE
+* None
 
 
 
