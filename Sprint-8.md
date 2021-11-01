@@ -108,7 +108,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Component Diagram
 
-![Component Diagram](https://drive.google.com/uc?export=view&id=1Yk-d2DvtAH2gJrOt8CCCFUUVWZPkn3z7)
+![Component Diagram](https://drive.google.com/uc?export=view&id=1ZmpaTQzYqKPjFfy80Gn5NwGXJUYeo3mi)
 
 ### Logical View
 
@@ -130,7 +130,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Activity Diagram
 
-![Use Case Diagram](https://drive.google.com/uc?export=view&id=1TPlVfR_llDN4a_K0bSFwoxYcOlVtheoL)
+![Use Case Diagram](https://drive.google.com/uc?export=view&id=1vuSXlJJT99gjjLAVX0MaQCSE6OuioLUg)
 
 #### Sequence Diagram
 
