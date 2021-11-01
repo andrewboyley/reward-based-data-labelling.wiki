@@ -268,10 +268,10 @@ Order of the backlog (stories) after re-prioritisation (and breaking down into P
 * Notify user that have received reward
 
 Tasks after re-prioritisation:
-* Change password rules to use RE
+* None
 
 Bugs after re-prioritisation:
-* None
+* Change password rules to use RE
 
 
 
