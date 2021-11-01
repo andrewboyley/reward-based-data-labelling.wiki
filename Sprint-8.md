@@ -294,3 +294,251 @@ What we should improve in future
 
 ### Daily Scrum
 
+Luka Zatezalo — 20/10/2021
+
+I'm going to miss the daily scrum tomorrow morning for reasons 👀 but I am planning on trying to do it tomorrow but the week is quite busy with other subject work
+
+Sorry for missing
+
+Je-Mé — 20/10/2021
+
+Oh my word. I missed it too
+
+Almost like I need to set an alarm, I'm losing track of time
+
+Have not gotten round to my task just yet but I will be getting round to it today/tomorrow
+
+@dev daily scrum
+
+James Alence — 20/10/2021
+
+I haven't started yet either, will get to it soon
+
+William Hill — 20/10/2021
+
+I also haven’t started. Will only get to it next week probably, after the test
+
+Ireton Liu — 20/10/2021
+
+haven't started on my side
+
+James Alence — 22/10/2021
+
+nothing on my side yet again, gonna start tomorrow
+
+Je-Mé — 22/10/2021
+
+Thank you for remembering to do this
+
+Luka Zatezalo — 22/10/2021
+
+I will get started on it after the PC test today
+
+James Alence — 23/10/2021
+
+went through the resizing today. didnt get much done but i +- get it now. gonna meet with 
+josh tomorrow to properly divide work
+
+James Alence — 24/10/2021
+
+worked with josh today made some progress, we have a pretty good plan of getting things 
+done though
+
+Je-Mé — 25/10/2021
+
+Still have not made much progress on my work, but it will get more of my attention this week 
+when there are slightly fewer things drawing my attention away
+
+Joshua Wacks(2143116) — 25/10/2021
+
+Are we meeting today at 10?
+
+Je-Mé — 25/10/2021
+
+That was the plan altough idk how feasable it is
+
+Luka Zatezalo — 27/10/2021
+
+Sorry for missing the daily scrum tomorrow again but PC and AAA have not been kind to me, 
+I really haven't looked much into SD but I will try to finish my section before Friday but 
+hopefully tomorrow
+
+William Hill — 27/10/2021
+
+Crap, sorry guys, but I completely forgot about this, I’m not going to be home in time 🙈
+
+I also haven’t done anything yet. I’ll start in the next day or two
+
+James Alence — 27/10/2021
+
+Won't make the meeting, didn't continue anything tho
+
+Je-Mé — 27/10/2021
+
+So I think let's just cancel that meeting then
+
+Ireton Liu — 27/10/2021
+
+i fixed the issue with labels starting with numbers by adding an extra generic term in front for 
+the class; fixed the delayed updated of the progress bar, this was caused by not awaiting an 
+asynchronous update of the labels before calculating the new progress, so the calculation 
+was done using old data, i fixed it by calling the calcProgress function explicitly at each 
+button click after awaiting for the label update to finish
+
+can't find where the third issue i have to fix is
+
+the 
+
+Author Dashboard List not displaying 'View More' button #19
+
+Ireton Liu — 27/10/2021
+
+would be greatly appreciated if someone who has time double check that they are indeed 
+working as intended, it's pushed to a branch called bug-fixes
+
+Je-Mé — 27/10/2021
+
+On the dashboard, there is the author tab, and that blue button that shows more doesn't 
+show up
+
+Ireton Liu — 27/10/2021
+
+it shows when i ran it
+
+Je-Mé — 27/10/2021
+
+Oh whoops
+
+Je-Mé — 28/10/2021
+
+This sprint would be more eventful I'm sure if everything else wasn't quite so eventful 😂  
+still haven't moved on my work @dev daily scrum
+
+Luka Zatezalo — 28/10/2021
+
+i have also not done anything yet
+
+Ireton Liu — 28/10/2021
+
+done with my part, made sure tests are passing
+
+Luka Zatezalo — 28/10/2021
+
+wasnt letting me using that emoji
+
+i feel cheated
+
+James Alence — 28/10/2021
+
+Today I removed login and signup buttons from the appbar and added them to the burger 
+menu when in mobile view
+
+William Hill — 28/10/2021
+
+Today I mimicked Je-Mé. I'll start on my stuff in the morning
+
+James Alence — 28/10/2021
+
+I redid the forms on login and finally got working tests on login 😫
+
+Joshua Wacks(2143116) — 29/10/2021
+
+Hey guys I've got most of my jobs done, but my wisdom teeth have decided to make an 
+appearance and it's quite painful. So I'm getting through the work, just at a slower pace.
+
+Je-Mé — 29/10/2021
+
+Hectic. I think your body could sense you needed some extra help to do all your work so it thought it would help you out by writing your wisdom teeth into the play - that's not lekker sorry to hear that
+
+Ireton Liu — 29/10/2021
+okay so i found the view more button not showing issue
+
+i have no reliable way of recreating it, and i think i managed to fix it
+
+don't know tho
+
+need someone else to have a look there
+
+a side effect of the fix is that if a section doesn't have a single item, then the view more 
+button doesn't even show up
+
+i don't really understand why that bug is happening and how my solution fixed it
+
+William Hill — 30/10/2021
+
+Guys, the service workers is a bit harder to get working with our current set up than I initially 
+realise. I’ll try a few more things, but I may not be able to get it working reliably in time
+
+Je-Mé — 30/10/2021
+
+All good. We picked more user stories than we needed. Thank you for your efforts 😊
+
+William Hill — 30/10/2021
+
+If anyone needs me to help, then I’ll contribute my share there 😁
+
+Luka Zatezalo — Yesterday at 12:10
+this is what the dark mode imagine looks like, if we want the circle to stay green ill make 
+another png 
+
+must just let me know so i can do it
+
+Joshua Wacks(2143116) — Yesterday at 12:12
+
+I like this dark mode version
+
+Luka Zatezalo — Yesterday at 12:12
+
+but the circle
+
+should it be pink or green
+
+i should have put this in graphics sorry
+
+Joshua Wacks(2143116) — Yesterday at 12:35
+
+It 'should' be green but I like the look of the pink, I am not sure what everyone else will think 
+though
+
+William Hill — Yesterday at 13:02
+
+What are the other colours we use in dark mode? If they're green, then the logo should be 
+green, otherwise it'll look all mismatched. But if they're not green, then go with the pink
+
+James Alence — Yesterday at 14:48
+
+finished up the resizing of the mobile stuff
+
+Joshua Wacks(2143116) — Today at 08:44
+
+@dev what time are we meeting today?
+
+Je-Mé — Today at 09:20
+
+10
+
+for merge and 11 with client
+
+Ireton Liu — Today at 09:57
+
+I'm gonna be 5 minutes late for this
+
+Ireton Liu — Today at 11:01
+
+can someone send the link pls
+
+William Hill — Today at 11:01
+
+meet.google.com/epu-gtoz-hyt
+
+Joshua Wacks(2143116) — Today at 19:28
+
+Are we meeting tomorrow to confirm everything?
+
+Je-Mé — Today at 22:27
+
+Yes
+
+Je-Mé — Today at 22:27
+
+At 11
