@@ -49,25 +49,53 @@
 ## User Stories
 
 # 1. 
+As a user I would like to see my user name on the app bar at all times so that I know which account I am using.
 
+
+**Acceptance criteria:**
+* Given that I am a user, when I am logged in then I will see my username on the app bar.
+* Given that I am a user, when I am logged out then I will not see my username on the app bar.
 
 # 2.
+As a user I would like to see the logo when in dark mode so that it is clearly visible.
 
+
+Acceptance criteria:
+* Given that I am a user, when I switch to dark mode then the logo will change to one different to the one on light mode.
+* Given that I am a user, when I switch themes then the logo will have a compatible look to the rest of the page. 
 
 # 3.
+As a user, when I get a form validation error I would like to get a useful error message rather than a symbolic error so that I can better understand what is wrong.
+
+Acceptance criteria: 
+* given I am using a form, when a form validation error is triggered, then an error message appears
+* given I am a user, when I interact with forms on the site, then I find the error messages aesthetically similar
 
 
 # 4.
+As a user I would like to be warned that the data is not the desired standard when .csv is exported before the job is done so that confusion about data reliability is avoided.
 
+
+Acceptance criteria: 
+* Given I am an author, when “export .csv” is clicked before the job is done then a warning message appears.
+* Given I am an author, when “export .csv” is clicked after the job is done, no warning message appears.
 
 # 5.
+As a user I would like to see my name more easily on the leader board so that I can see how I compare to everyone else.
 
+
+Acceptance criteria: 
+* Given I have progress on a job, when I view the leader board then my name will be highlighted.
+* Given I do not have progress on a job, when I view the leader board then no name will be highlighted.
 
 # 6.
+As a user, when I switch to mobile view I would like the formatting to be convenient so that navigation is easier on mobile.
 
-
-# 7.
-
+Acceptance criteria: 
+* Given that I am in desktop view, when I change to mobile view then the following are changed:
+  * Cards are resized
+  * Progress bars are resized
+  * Login and register buttons are added to burger menu
 
 
 ***
