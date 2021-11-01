@@ -124,7 +124,7 @@ In case of not loading: https://drive.google.com/drive/folders/1ZNXHAE-M8M-LAW-y
 
 #### Deployment Diagram
 
-![Deployment Diagram](https://drive.google.com/uc?export=view&id=1_rCCTQTGCRs3vuJaorO-5YAB-QmtnSWw)
+![Deployment Diagram](https://drive.google.com/uc?export=view&id=1y0WBAIAgIGOOaB4gBh5UoUC_ZR-JDN9p)
 
 ### Process View
 
