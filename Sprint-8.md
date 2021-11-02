@@ -61,8 +61,8 @@ As a user I would like to see the logo when in dark mode so that it is clearly v
 
 
 Acceptance criteria:
-* Given that I am a user, when I switch to dark mode then the logo will change to one different to the one on light mode.
-* Given that I am a user, when I switch themes then the logo will have a compatible look to the rest of the page. 
+* Given that I am a user, when I switch to dark mode then the logo will complement the rest of the colours.
+* Given that I am a user, when I switch to light mode then the logo will have a compatible look to the rest of the page. 
 
 # 3.
 As a user, when I get a form validation error I would like to get a useful error message rather than a symbolic error so that I can better understand what is wrong.
