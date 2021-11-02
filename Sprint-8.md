@@ -73,12 +73,12 @@ Acceptance criteria:
 
 
 # 4.
-As a user I would like to be warned that the data is not the desired standard when .csv is exported before the job is done so that confusion about data reliability is avoided.
+As an author I would like to be warned that the job is incomplete when the labels are exported to CSV before the job is done so that I am aware that the data may not be reliable.
 
 
 Acceptance criteria: 
 * Given I am an author, when “export .csv” is clicked before the job is done then a warning message appears.
-* Given I am an author, when “export .csv” is clicked after the job is done, no warning message appears.
+* Given I am an author, when “export .csv” is clicked after the job is done then no warning message appears.
 
 # 5.
 As a user I would like to see my name more easily on the leader board so that I can see how I compare to everyone else.
