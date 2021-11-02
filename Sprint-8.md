@@ -92,10 +92,9 @@ Acceptance criteria:
 As a user, when I switch to mobile view I would like the formatting to be convenient so that navigation is easier on mobile.
 
 Acceptance criteria: 
-* Given that I am in desktop view, then the following are changed, when I change to mobile view:
-  * Cards are resized
-  * Progress bars are resized
-  * Login and register buttons are added to burger menu
+* Given that I am in mobile view, when I view a Job Summary Card, then its content it reworked so that it displays correctly.
+* Given that I am in mobile view, when I view my Home Page, then the leaderboard becomes collapsable.
+* Given that I am in mobile view, when I view my Dashboard, then navigation arrows appear to view all the tabs.
 
 
 ***
