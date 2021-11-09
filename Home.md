@@ -1,13 +1,17 @@
 # Welcome to Jinx
 
-Jinx is a rewards based data labelling project handled by a group of computer science students from the university of the Witwatersrand. 
+Jinx is a rewards based data labelling project handled by a group of computer science students from the University of the Witwatersrand. 
 
 ## About the system
 
-Jinx is intended to simplify the process of machine learning by removing the need to label the data yourself. At this time, the program focuses on labelling image data only. The functionality implemented so far allows users to login, register, create, view and accept jobs. There is also a dashboard where jobs created by the user, jobs the user has accepted and jobs that can still be accepted by the user can be viewed together in one place.
+Jinx simplifies the process of training a model for ML engineers by providing a platform on which data can be labelled. At this time, the program focuses on labelling image data only.
 
-In the near future we are planning to include functionality where users can label data and receive rewards for labelling data. Thereafter, much of our focus will be on quality assurance of the labelled data that the labellers produce. We also plan to break large jobs into batches to make them more appealing.
+When a user lands on the jinx page, they may register a new user account, or should they already have an account, login. We have implemented Auth that prevents users from accessing pages they should not have access to. This is achieved using a JWT (JSON Web Token) stored in cache, which identifies the user. 
 
+Once logged in the suer is directed to a dashboard where they may create jobs, accept and label jobs that other people have created, quit jobs that they have accepted and view results for jobs that they have authored. 
 
-Watch this space.
+In other to ensure the quality of the labelling is of a sufficient standard, we have also implemented a user ranking calculated as follows:
+((#times my label was selected)/(#times most popular label was selected) for each label I selected) /(#labels I selected)
+
+Finally, on the results page, a user may download a CSV of the results for their machine learning project.
 
