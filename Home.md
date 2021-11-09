@@ -11,7 +11,16 @@ When a user lands on the jinx page, they may register a new user account, or sho
 Once logged in the user is directed to a dashboard where they may create jobs, accept and label jobs that other people have created, quit jobs that they have accepted and view results for jobs that they have authored. 
 
 A reward amount will be allocated to the user on completion of a job to encourage users to complete more jobs. In order to ensure the quality of the labelling is of a sufficient standard, we have also implemented a user ranking calculated as follows:
-((#times my label was selected)/(#times most popular label was selected) for each label I selected) /(#labels I selected)
+```
+UserRating = 0
+For each completed job:
+    For each image:
+        Total = 0
+        For each label selected:
+            Total +=  #times my label was selected#times most popular label was selected	
+        UserRating += total#labels I selected
+UserRating =UserRating#jobs user has completed
+```
 
 Finally, on the results page, a user may download a CSV of the results for their machine learning project.
 
