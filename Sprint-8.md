@@ -214,12 +214,14 @@ _Attendees:_
 Alex Vogt, James Alence, Ireton Liu, William Hill, Je-Mé Kruger-Baartjes, Joshua Wacks, Luka Zatezalo
 
 Agenda
-* Items re-added from sprint 4 to the backlog
+* Items re-added from sprint 7 to the backlog
 * Adding any new items to the product backlog
 * Reorganising the product backlog by importance
 
 ***Summary***
+
 No need to edit/modify epics - they still contain all the high-level functionality
+
 Item re-added to backlog form Sprint 7:
 * None
 New items added to the backlog:
@@ -318,6 +320,7 @@ Alex Vogt, William Hill, Je-Mé Kruger-Baartjes, Luka Zatezalo, Ireton Liu, Andr
 * how to improve what went badly in the future
 
 **Summary**
+
 What went well
 * even though we were all busy we still managed to get our various tasks done
 * there has always been an ability to ask for help if needed
